@@ -1,0 +1,1218 @@
+id	Gender	Age	Class	Flight Distance	Ease of Online booking	Baggage handling	Inflight service	Cleanliness	Departure Delay in Minutes	Arrival Delay in Minutes	satisfaction
+19556	Female	52	Eco	160	3	5	5	5	50	44.0	satisfied
+90035	Female	36	Business	2863	3	4	4	5	0	0.0	satisfied
+12360	Male	20	Eco	192	2	3	2	2	0	0.0	neutral or dissatisfied
+77959	Male	44	Business	3377	0	1	1	4	0	6.0	satisfied
+36875	Female	49	Eco	1182	4	2	2	4	0	20.0	satisfied
+39177	Male	16	Eco	311	3	1	2	5	0	0.0	satisfied
+79433	Female	77	Business	3987	5	5	5	3	0	0.0	satisfied
+97286	Female	43	Business	2556	2	4	4	3	77	65.0	satisfied
+27508	Male	47	Eco	556	2	5	3	5	1	0.0	satisfied
+62482	Female	46	Business	1744	2	4	4	4	28	14.0	satisfied
+47583	Female	47	Eco	1235	1	3	3	4	29	19.0	satisfied
+115550	Female	33	Business	325	5	2	2	4	18	7.0	neutral or dissatisfied
+119987	Female	46	Business	1009	5	5	5	3	0	0.0	satisfied
+42141	Female	60	Business	451	4	5	5	5	117	113.0	satisfied
+2274	Female	52	Business	925	2	4	4	5	10	0.0	satisfied
+22470	Male	50	Eco	83	0	4	5	2	5	2.0	neutral or dissatisfied
+124915	Female	31	Eco	728	5	3	3	2	2	0.0	neutral or dissatisfied
+17836	Male	52	Eco Plus	1075	5	5	5	4	0	0.0	satisfied
+76872	Female	43	Eco	1927	3	5	5	3	0	0.0	neutral or dissatisfied
+64287	Female	50	Business	3799	5	4	4	5	8	0.0	satisfied
+63995	Male	60	Business	612	4	5	5	5	21	49.0	satisfied
+75855	Male	43	Eco	1437	3	4	5	2	0	0.0	neutral or dissatisfied
+106181	Male	55	Eco	302	4	2	3	4	0	0.0	neutral or dissatisfied
+44304	Male	25	Business	1428	4	3	5	4	0	0.0	satisfied
+82602	Female	30	Eco	528	5	3	4	2	0	0.0	neutral or dissatisfied
+7823	Male	62	Eco	710	3	5	4	2	0	0.0	neutral or dissatisfied
+127781	Male	24	Business	3680	4	5	4	2	0	0.0	satisfied
+34501	Female	22	Eco	1521	1	1	5	4	3	13.0	satisfied
+121658	Male	44	Business	1543	3	5	5	5	0	0.0	satisfied
+20219	Male	51	Eco	235	3	3	4	4	0	0.0	neutral or dissatisfied
+67551	Male	43	Business	1235	1	5	3	5	0	0.0	neutral or dissatisfied
+48994	Female	56	Eco	308	3	2	2	2	0	0.0	satisfied
+70811	Male	41	Eco	624	2	3	4	5	0	0.0	neutral or dissatisfied
+75241	Male	22	Eco	1846	4	4	4	5	40	68.0	neutral or dissatisfied
+12312	Female	53	Eco	192	2	5	5	4	0	1.0	satisfied
+48372	Male	12	Eco	674	3	5	4	1	80	70.0	neutral or dissatisfied
+51477	Female	39	Business	370	3	4	4	5	10	12.0	satisfied
+84204	Female	55	Business	3169	1	5	5	5	73	68.0	satisfied
+70990	Female	32	Business	802	4	4	5	2	0	10.0	neutral or dissatisfied
+101991	Female	40	Eco	628	1	5	4	5	4	0.0	neutral or dissatisfied
+87447	Female	42	Business	373	3	5	5	4	0	0.0	neutral or dissatisfied
+16112	Male	24	Eco	725	4	3	5	2	0	4.0	satisfied
+16172	Male	22	Business	277	3	3	2	3	116	177.0	neutral or dissatisfied
+106558	Female	28	Business	1024	1	5	4	4	0	3.0	satisfied
+11536	Female	36	Eco Plus	267	3	3	4	2	59	55.0	neutral or dissatisfied
+47773	Female	62	Eco	550	1	5	5	2	92	90.0	satisfied
+70521	Female	60	Business	1889	3	5	5	3	0	0.0	satisfied
+96283	Female	59	Eco	460	2	4	5	2	4	2.0	neutral or dissatisfied
+117993	Female	49	Business	3295	3	5	5	3	0	4.0	satisfied
+74703	Female	44	Eco	1205	2	4	4	2	0	0.0	neutral or dissatisfied
+110840	Female	58	Eco Plus	990	2	1	1	3	0	0.0	neutral or dissatisfied
+88249	Male	24	Business	444	4	5	5	2	20	32.0	satisfied
+125877	Female	53	Eco	520	2	4	4	3	17	0.0	satisfied
+83968	Male	56	Eco	321	4	3	3	2	0	0.0	neutral or dissatisfied
+122719	Female	30	Business	651	4	4	5	5	0	0.0	satisfied
+3949	Male	27	Business	764	3	3	2	2	30	46.0	neutral or dissatisfied
+45542	Male	27	Business	566	3	1	1	5	0	0.0	satisfied
+43742	Female	67	Eco	626	3	3	3	5	0	0.0	neutral or dissatisfied
+122093	Female	32	Eco	130	3	4	3	4	3	4.0	neutral or dissatisfied
+121454	Male	36	Eco	331	2	4	3	1	0	0.0	neutral or dissatisfied
+738	Male	44	Business	158	3	4	4	5	66	57.0	satisfied
+75235	Female	70	Eco	1829	1	5	5	3	0	0.0	neutral or dissatisfied
+88653	Female	55	Eco	646	3	5	5	3	0	3.0	neutral or dissatisfied
+26594	Male	66	Eco	404	1	3	5	4	9	6.0	satisfied
+38339	Female	19	Business	2738	5	3	2	3	0	0.0	satisfied
+46063	Female	53	Eco Plus	964	1	4	4	4	6	0.0	neutral or dissatisfied
+27957	Male	22	Business	1660	2	2	4	2	0	0.0	neutral or dissatisfied
+17270	Female	69	Eco	872	2	5	5	3	14	0.0	neutral or dissatisfied
+87976	Female	42	Business	1898	5	5	5	3	49	47.0	satisfied
+31640	Female	41	Business	967	2	4	4	5	44	40.0	satisfied
+41461	Female	53	Business	1242	3	1	1	4	3	0.0	neutral or dissatisfied
+15143	Male	35	Business	1042	2	3	3	2	0	0.0	neutral or dissatisfied
+78136	Female	54	Business	153	3	2	2	5	0	0.0	neutral or dissatisfied
+120433	Male	44	Business	366	2	4	4	4	5	24.0	satisfied
+41440	Female	26	Eco Plus	913	2	1	4	4	0	0.0	neutral or dissatisfied
+15963	Female	44	Eco	528	2	5	5	3	0	0.0	neutral or dissatisfied
+64303	Female	24	Eco	1172	3	5	5	5	28	27.0	neutral or dissatisfied
+3608	Female	54	Eco	999	2	5	5	4	0	0.0	neutral or dissatisfied
+7744	Male	42	Eco Plus	489	2	3	2	2	0	0.0	neutral or dissatisfied
+21276	Male	36	Eco	692	1	3	2	1	0	0.0	neutral or dissatisfied
+58576	Female	61	Business	1585	3	3	3	4	24	20.0	satisfied
+53888	Female	50	Eco	140	2	2	2	5	0	0.0	neutral or dissatisfied
+10980	Male	27	Business	2729	3	4	2	5	44	52.0	satisfied
+54151	Male	55	Business	1400	5	3	3	4	1	0.0	neutral or dissatisfied
+115641	Male	21	Eco	447	1	3	3	1	7	0.0	neutral or dissatisfied
+58584	Female	31	Business	334	2	3	4	5	5	0.0	neutral or dissatisfied
+50472	Female	37	Eco	158	1	3	3	1	24	20.0	neutral or dissatisfied
+102623	Female	50	Business	3696	5	5	5	5	9	0.0	satisfied
+31533	Female	21	Eco	846	1	5	5	3	9	17.0	neutral or dissatisfied
+42287	Female	53	Eco	329	0	4	4	1	0	0.0	neutral or dissatisfied
+70467	Male	45	Business	2580	3	5	5	4	0	11.0	satisfied
+20461	Female	42	Eco	84	3	3	4	5	0	34.0	neutral or dissatisfied
+113346	Male	59	Business	3358	3	4	4	3	0	0.0	satisfied
+115566	Female	54	Eco	308	4	2	2	1	83	95.0	neutral or dissatisfied
+119896	Female	46	Business	912	1	4	4	4	5	0.0	satisfied
+88853	Female	52	Eco Plus	406	3	2	2	4	0	0.0	neutral or dissatisfied
+24895	Female	38	Eco	397	2	4	5	5	0	0.0	neutral or dissatisfied
+31122	Male	35	Business	2409	3	4	4	3	0	0.0	satisfied
+91231	Female	41	Eco	545	2	4	4	4	0	0.0	neutral or dissatisfied
+61426	Female	40	Business	2419	2	3	5	4	0	0.0	neutral or dissatisfied
+68873	Female	36	Eco	1061	2	2	2	4	13	0.0	neutral or dissatisfied
+125701	Male	67	Eco	899	2	4	5	2	0	0.0	neutral or dissatisfied
+94999	Female	38	Eco	293	4	4	4	5	5	0.0	satisfied
+56694	Female	50	Eco	1085	3	5	5	4	0	0.0	neutral or dissatisfied
+62010	Male	50	Business	2475	5	2	2	5	0	0.0	satisfied
+95868	Male	54	Business	2544	3	3	3	5	62	66.0	satisfied
+123064	Male	56	Business	2556	4	4	4	5	117	113.0	satisfied
+103418	Male	38	Eco	237	3	4	3	2	0	2.0	neutral or dissatisfied
+73456	Female	7	Eco	1120	3	4	5	2	16	13.0	neutral or dissatisfied
+8851	Female	32	Business	2668	4	5	5	4	2	0.0	satisfied
+64241	Male	45	Eco	1660	1	2	3	4	0	7.0	neutral or dissatisfied
+81723	Male	25	Eco	1310	2	3	4	3	0	24.0	neutral or dissatisfied
+88237	Female	45	Business	2374	5	4	4	5	0	0.0	satisfied
+50619	Male	34	Eco	209	0	5	3	1	0	0.0	neutral or dissatisfied
+54444	Male	20	Eco Plus	305	3	4	5	1	5	2.0	neutral or dissatisfied
+64765	Female	36	Eco	247	2	3	2	1	16	6.0	neutral or dissatisfied
+15941	Male	36	Eco	338	3	3	3	2	0	0.0	neutral or dissatisfied
+14965	Male	27	Business	3200	1	2	1	5	0	0.0	satisfied
+36897	Male	40	Eco	1368	2	3	4	3	0	0.0	neutral or dissatisfied
+127954	Male	31	Business	1999	4	4	4	5	0	4.0	satisfied
+27872	Male	25	Eco Plus	680	0	4	5	1	0	0.0	satisfied
+35854	Male	42	Business	537	2	5	5	3	0	0.0	satisfied
+14527	Female	45	Eco	288	1	5	5	3	29	40.0	satisfied
+47021	Male	59	Business	639	2	3	3	1	0	11.0	neutral or dissatisfied
+11224	Male	34	Eco	201	3	1	1	2	3	8.0	neutral or dissatisfied
+3921	Female	22	Eco	213	3	1	2	3	0	17.0	neutral or dissatisfied
+69463	Male	21	Eco	1096	2	3	4	2	0	0.0	neutral or dissatisfied
+47050	Male	26	Business	1680	1	4	3	3	27	10.0	neutral or dissatisfied
+21970	Male	37	Business	2401	2	4	4	5	94	86.0	satisfied
+30046	Male	38	Business	2746	2	4	4	5	0	0.0	satisfied
+1256	Female	17	Eco	89	3	5	5	5	0	0.0	neutral or dissatisfied
+73813	Male	15	Eco Plus	192	2	5	5	5	5	8.0	neutral or dissatisfied
+110928	Female	53	Eco	404	3	5	5	2	0	0.0	neutral or dissatisfied
+102981	Male	39	Business	546	4	5	4	2	93	88.0	neutral or dissatisfied
+61571	Male	40	Business	2400	4	5	5	3	0	0.0	satisfied
+3796	Female	28	Eco Plus	599	2	3	3	4	0	46.0	neutral or dissatisfied
+73906	Female	27	Business	2342	3	5	5	2	10	0.0	neutral or dissatisfied
+74090	Female	41	Business	3046	5	4	4	5	0	0.0	satisfied
+76645	Female	7	Eco	516	2	5	4	5	0	0.0	neutral or dissatisfied
+100462	Male	48	Business	759	3	5	5	2	2	1.0	neutral or dissatisfied
+54164	Male	13	Eco	1400	1	3	4	2	0	0.0	neutral or dissatisfied
+6147	Female	48	Business	491	3	4	4	5	0	0.0	satisfied
+1262	Female	49	Eco	134	3	4	4	4	8	3.0	neutral or dissatisfied
+20310	Male	26	Business	900	5	5	5	1	5	0.0	satisfied
+46896	Male	22	Business	3648	2	3	3	3	0	0.0	satisfied
+7237	Female	53	Business	3769	5	4	2	1	180	178.0	neutral or dissatisfied
+44293	Female	43	Eco	563	4	4	4	5	0	0.0	satisfied
+52496	Male	56	Business	3131	1	5	4	5	0	0.0	satisfied
+68263	Female	69	Eco	631	2	5	5	1	0	0.0	neutral or dissatisfied
+5289	Male	59	Eco	351	4	4	4	1	0	0.0	satisfied
+109359	Female	56	Business	1189	3	2	2	3	9	0.0	satisfied
+94988	Male	11	Eco	562	5	5	2	3	0	0.0	satisfied
+53605	Female	25	Eco	1874	3	4	1	4	86	78.0	satisfied
+11005	Female	29	Eco	158	4	2	2	2	0	0.0	satisfied
+14794	Female	48	Eco	95	3	5	5	2	0	0.0	satisfied
+49480	Female	42	Business	266	1	4	4	1	0	0.0	satisfied
+120440	Male	15	Eco	449	1	5	5	3	0	0.0	neutral or dissatisfied
+55823	Female	49	Business	1416	4	5	4	2	0	0.0	neutral or dissatisfied
+107792	Male	41	Business	2388	2	4	4	5	29	18.0	satisfied
+80531	Male	43	Business	1678	2	2	2	5	0	0.0	satisfied
+128145	Male	60	Business	1972	2	5	5	3	0	0.0	satisfied
+63370	Female	42	Eco	337	4	1	3	2	0	0.0	satisfied
+12452	Female	8	Eco	253	3	2	3	4	0	0.0	neutral or dissatisfied
+16145	Female	42	Eco	212	3	5	5	2	82	72.0	satisfied
+44418	Male	18	Eco Plus	342	1	4	3	3	32	41.0	neutral or dissatisfied
+95746	Male	47	Business	3556	2	5	5	4	0	0.0	satisfied
+41134	Female	27	Eco	191	4	3	3	5	16	12.0	neutral or dissatisfied
+3214	Female	67	Eco Plus	693	3	1	1	4	100	91.0	neutral or dissatisfied
+74101	Male	38	Business	641	5	4	5	2	0	0.0	satisfied
+106220	Female	20	Eco	471	4	4	4	3	0	0.0	neutral or dissatisfied
+88134	Female	60	Business	3823	1	5	5	3	1	0.0	satisfied
+64475	Male	23	Business	282	4	5	4	4	9	1.0	satisfied
+123812	Male	25	Business	544	3	5	4	2	0	0.0	neutral or dissatisfied
+88893	Female	38	Business	2955	3	4	4	3	0	0.0	satisfied
+31244	Female	40	Business	2806	1	5	5	5	0	4.0	satisfied
+97762	Male	19	Eco	587	3	5	4	1	0	0.0	neutral or dissatisfied
+59851	Female	61	Business	2073	3	4	4	5	6	0.0	satisfied
+25137	Male	44	Eco	1249	3	3	4	5	25	6.0	neutral or dissatisfied
+18412	Female	22	Eco	284	3	5	5	3	34	35.0	neutral or dissatisfied
+87192	Female	8	Eco	946	2	3	3	3	2	0.0	neutral or dissatisfied
+127062	Female	45	Business	3947	4	3	3	3	25	16.0	neutral or dissatisfied
+112169	Male	46	Eco	895	4	3	5	1	40	25.0	satisfied
+127798	Female	54	Business	1634	5	3	3	1	90	77.0	neutral or dissatisfied
+91778	Male	62	Eco	588	1	3	3	1	0	0.0	neutral or dissatisfied
+42609	Female	25	Business	2533	5	2	3	2	0	0.0	satisfied
+67482	Female	32	Eco	641	3	4	4	2	0	0.0	neutral or dissatisfied
+91108	Female	65	Eco	581	4	1	1	5	1	3.0	neutral or dissatisfied
+102318	Male	40	Business	223	2	4	5	2	0	0.0	neutral or dissatisfied
+51281	Female	30	Eco Plus	326	0	3	5	2	0	0.0	satisfied
+6528	Female	67	Eco	599	3	3	3	1	0	0.0	neutral or dissatisfied
+121232	Male	51	Business	2075	5	5	5	3	0	0.0	satisfied
+72478	Female	47	Business	964	4	5	5	3	1	3.0	satisfied
+122788	Female	38	Eco	599	4	3	3	1	8	0.0	neutral or dissatisfied
+5528	Male	54	Business	3138	1	4	4	4	0	0.0	satisfied
+107726	Female	57	Eco	251	0	3	1	3	0	4.0	neutral or dissatisfied
+72606	Male	13	Eco	1119	1	4	5	2	0	0.0	neutral or dissatisfied
+75522	Female	20	Eco	337	4	4	5	4	0	0.0	satisfied
+125687	Female	45	Business	759	2	2	2	4	23	94.0	neutral or dissatisfied
+79908	Female	51	Business	2344	2	3	3	3	0	0.0	satisfied
+117345	Male	25	Business	296	0	4	5	2	0	0.0	satisfied
+73465	Female	39	Eco	1005	2	5	4	5	168	163.0	neutral or dissatisfied
+95851	Female	46	Business	580	3	4	4	5	18	16.0	satisfied
+44992	Male	53	Eco	359	3	3	4	1	0	0.0	neutral or dissatisfied
+70631	Female	61	Eco	1217	0	4	4	4	0	0.0	satisfied
+13761	Female	61	Eco Plus	384	5	4	4	5	96	102.0	satisfied
+74968	Male	16	Eco	2586	3	4	4	4	45	42.0	neutral or dissatisfied
+12371	Female	44	Business	2903	1	2	2	1	0	1.0	neutral or dissatisfied
+8378	Female	17	Business	3170	5	3	5	5	16	0.0	satisfied
+82080	Female	50	Eco	1276	2	2	2	1	35	49.0	neutral or dissatisfied
+107972	Female	40	Business	825	4	4	5	5	0	4.0	satisfied
+101228	Male	47	Business	2204	5	2	2	3	6	0.0	satisfied
+85577	Female	80	Business	3464	1	4	4	4	0	0.0	satisfied
+2717	Female	38	Eco	562	5	3	3	4	0	0.0	satisfied
+88529	Male	31	Eco	404	5	4	4	3	0	0.0	satisfied
+91613	Male	59	Business	1199	2	4	4	1	0	15.0	neutral or dissatisfied
+88865	Female	22	Business	1968	4	3	4	4	0	0.0	neutral or dissatisfied
+96960	Female	53	Business	2560	5	3	3	3	0	3.0	satisfied
+51191	Female	56	Eco Plus	308	2	4	4	2	0	0.0	satisfied
+9461	Female	48	Eco	362	5	3	3	4	0	0.0	neutral or dissatisfied
+66384	Male	38	Business	1562	3	5	4	2	2	25.0	neutral or dissatisfied
+41934	Male	64	Eco	129	1	5	4	1	13	9.0	neutral or dissatisfied
+25381	Male	67	Eco	591	2	4	5	5	0	0.0	neutral or dissatisfied
+14757	Female	62	Business	3692	4	4	4	2	0	0.0	satisfied
+94013	Male	57	Business	1859	1	4	4	5	16	15.0	satisfied
+80107	Female	27	Eco	986	1	1	3	1	24	32.0	neutral or dissatisfied
+23590	Female	25	Eco	1024	1	4	4	5	13	11.0	neutral or dissatisfied
+110384	Female	52	Eco	919	4	3	3	1	85	72.0	neutral or dissatisfied
+15069	Female	45	Eco Plus	576	2	4	4	2	0	0.0	satisfied
+17128	Female	23	Eco	423	3	3	3	1	6	13.0	neutral or dissatisfied
+54060	Male	55	Eco	1416	2	5	5	5	1	0.0	satisfied
+129240	Male	53	Business	1464	2	3	3	3	0	0.0	neutral or dissatisfied
+97165	Female	9	Eco	715	4	4	4	1	11	4.0	satisfied
+111696	Male	33	Business	541	3	5	4	4	86	85.0	satisfied
+1887	Male	64	Business	293	3	4	4	3	3	0.0	neutral or dissatisfied
+89086	Female	8	Eco	2092	3	3	3	4	26	23.0	neutral or dissatisfied
+35485	Male	34	Eco	1053	4	5	5	3	34	15.0	neutral or dissatisfied
+35719	Male	59	Eco	2521	1	2	2	5	0	2.0	neutral or dissatisfied
+85669	Female	13	Business	2544	3	4	3	3	0	0.0	neutral or dissatisfied
+1137	Male	44	Eco	158	4	1	5	2	0	0.0	neutral or dissatisfied
+8358	Male	54	Business	1741	1	4	4	3	0	0.0	satisfied
+17217	Male	36	Business	2651	4	5	5	3	10	0.0	satisfied
+44847	Female	11	Eco	760	3	5	4	5	102	88.0	neutral or dissatisfied
+96673	Female	32	Eco	1036	1	5	4	5	12	9.0	neutral or dissatisfied
+80152	Male	42	Eco	2586	3	3	4	1	0	0.0	neutral or dissatisfied
+82277	Female	27	Eco	1081	1	3	1	2	4	0.0	neutral or dissatisfied
+123927	Male	33	Eco	646	2	3	5	3	1	0.0	neutral or dissatisfied
+115766	Female	28	Business	308	3	3	3	1	0	0.0	neutral or dissatisfied
+21134	Male	44	Eco	227	0	4	5	2	0	0.0	satisfied
+112062	Male	49	Eco	1754	3	3	4	4	33	28.0	neutral or dissatisfied
+28643	Male	59	Business	2176	2	5	5	4	5	0.0	satisfied
+108010	Male	20	Business	271	0	4	4	1	0	0.0	satisfied
+92145	Female	46	Business	1522	3	4	4	5	0	0.0	satisfied
+115846	Male	36	Eco	325	5	3	3	5	0	0.0	satisfied
+99685	Female	62	Business	3217	2	4	4	5	19	16.0	satisfied
+112072	Male	59	Business	1491	3	3	3	3	15	14.0	satisfied
+119226	Female	29	Eco	331	3	2	4	3	0	0.0	neutral or dissatisfied
+115925	Female	41	Business	371	2	2	1	1	35	30.0	neutral or dissatisfied
+106552	Male	7	Eco	727	1	1	4	4	0	0.0	neutral or dissatisfied
+25126	Female	65	Business	1249	3	3	3	5	40	44.0	neutral or dissatisfied
+33426	Male	50	Business	2614	2	2	2	4	0	9.0	satisfied
+125844	Female	20	Eco	951	3	3	4	2	57	41.0	neutral or dissatisfied
+70328	Female	58	Business	2498	3	5	5	3	0	0.0	satisfied
+88847	Female	45	Eco Plus	545	2	4	2	3	14	20.0	neutral or dissatisfied
+108398	Male	46	Eco Plus	1838	1	5	5	5	0	0.0	neutral or dissatisfied
+97316	Female	43	Business	3724	3	5	5	3	19	7.0	satisfied
+124811	Male	26	Business	280	2	2	3	2	0	6.0	neutral or dissatisfied
+23012	Male	41	Eco Plus	641	1	3	5	5	0	0.0	satisfied
+18088	Female	50	Eco	488	3	5	5	3	0	0.0	neutral or dissatisfied
+37982	Male	38	Business	1237	3	5	5	5	6	0.0	neutral or dissatisfied
+31332	Female	38	Eco	1062	1	4	3	3	0	0.0	neutral or dissatisfied
+97455	Female	55	Business	2699	2	3	3	4	0	3.0	satisfied
+28901	Female	49	Business	679	1	4	4	1	51	71.0	satisfied
+107606	Male	33	Business	423	4	4	5	4	0	5.0	neutral or dissatisfied
+53258	Female	57	Business	4817	4	4	4	5	0	19.0	satisfied
+14292	Female	35	Business	3833	3	5	5	4	0	3.0	satisfied
+68232	Female	40	Business	2559	5	4	4	3	0	0.0	satisfied
+51224	Female	37	Eco Plus	373	4	1	1	3	0	0.0	neutral or dissatisfied
+121386	Female	52	Eco	2279	2	5	4	2	17	79.0	neutral or dissatisfied
+31668	Male	41	Eco	862	2	2	3	2	0	0.0	satisfied
+24628	Female	14	Eco	666	3	5	4	1	243	251.0	neutral or dissatisfied
+95876	Female	32	Business	759	2	4	4	5	0	0.0	satisfied
+62793	Male	11	Eco	2338	2	5	4	1	152	151.0	neutral or dissatisfied
+83516	Male	12	Eco	946	1	2	3	2	0	0.0	neutral or dissatisfied
+13221	Male	41	Eco	772	3	4	3	4	0	0.0	satisfied
+100404	Female	45	Business	1011	2	4	5	4	0	0.0	neutral or dissatisfied
+121453	Male	21	Eco	257	2	1	5	5	0	1.0	neutral or dissatisfied
+21454	Female	31	Eco	164	3	3	3	2	0	0.0	neutral or dissatisfied
+15937	Male	38	Eco	166	2	4	5	4	17	17.0	satisfied
+70105	Male	40	Business	2280	4	5	5	5	19	38.0	satisfied
+47540	Male	13	Eco	590	5	4	4	5	0	0.0	satisfied
+57561	Female	44	Business	1597	2	2	2	4	0	5.0	satisfied
+124103	Female	66	Business	2264	4	3	3	4	0	0.0	neutral or dissatisfied
+125736	Female	30	Eco Plus	814	5	1	3	5	0	0.0	satisfied
+93362	Male	44	Eco	1024	3	4	3	4	2	0.0	neutral or dissatisfied
+95429	Female	53	Business	3276	0	3	3	5	0	0.0	satisfied
+106943	Female	37	Business	2567	4	5	5	5	0	12.0	satisfied
+100691	Female	39	Eco	889	2	4	4	3	38	30.0	neutral or dissatisfied
+119948	Male	29	Business	1009	2	4	4	3	0	0.0	neutral or dissatisfied
+15778	Male	38	Eco	198	5	4	3	4	42	65.0	neutral or dissatisfied
+68342	Male	59	Business	1598	3	5	5	5	0	0.0	satisfied
+24665	Male	19	Eco	873	1	4	5	4	57	65.0	neutral or dissatisfied
+81029	Female	39	Business	1399	2	5	5	5	16	4.0	satisfied
+70371	Male	22	Eco	1145	3	4	5	4	0	10.0	neutral or dissatisfied
+1386	Male	50	Eco Plus	282	0	4	4	4	18	10.0	satisfied
+35225	Male	22	Eco	1076	1	2	1	5	47	62.0	satisfied
+86204	Male	56	Business	3927	4	4	4	4	0	1.0	satisfied
+126370	Male	39	Eco	507	4	4	5	4	0	0.0	neutral or dissatisfied
+116184	Male	29	Eco	325	4	4	4	5	0	0.0	satisfied
+89613	Male	42	Business	3404	5	5	5	3	8	0.0	satisfied
+99020	Male	56	Business	2387	4	3	3	3	33	21.0	satisfied
+18463	Male	27	Business	192	3	2	3	4	0	1.0	satisfied
+96637	Female	21	Eco	972	2	5	5	4	0	0.0	neutral or dissatisfied
+114678	Female	42	Business	362	1	5	5	5	0	17.0	satisfied
+97639	Female	48	Business	1587	1	4	4	3	60	68.0	satisfied
+75061	Male	53	Business	2611	4	4	4	4	0	0.0	satisfied
+51744	Female	64	Eco	651	4	2	2	5	0	0.0	neutral or dissatisfied
+44413	Female	49	Eco	342	3	4	4	5	0	0.0	neutral or dissatisfied
+2389	Female	49	Business	1625	5	5	5	5	0	4.0	satisfied
+105062	Male	23	Eco Plus	361	3	4	5	3	0	0.0	neutral or dissatisfied
+91464	Male	50	Business	3511	3	3	3	3	0	29.0	neutral or dissatisfied
+55721	Male	51	Eco Plus	927	1	4	4	2	0	0.0	neutral or dissatisfied
+65726	Male	34	Business	3666	4	5	5	3	0	0.0	satisfied
+8473	Female	49	Business	1187	1	3	3	3	33	40.0	satisfied
+13488	Female	56	Eco	106	2	5	5	3	11	4.0	satisfied
+58611	Male	46	Business	235	2	4	4	3	24	24.0	satisfied
+39607	Male	25	Eco	965	2	4	5	2	0	0.0	neutral or dissatisfied
+41704	Female	68	Eco Plus	936	3	5	5	4	0	0.0	neutral or dissatisfied
+126579	Female	10	Eco	1558	2	3	4	1	91	93.0	neutral or dissatisfied
+44232	Female	44	Eco	222	1	3	3	3	0	0.0	satisfied
+44021	Male	61	Business	680	4	2	1	3	2	0.0	neutral or dissatisfied
+67502	Female	18	Eco Plus	641	3	1	4	4	13	1.0	neutral or dissatisfied
+19525	Female	58	Business	3065	0	2	2	3	0	0.0	satisfied
+110015	Female	58	Business	3736	1	2	2	3	52	41.0	neutral or dissatisfied
+30960	Male	64	Eco	1024	4	5	4	4	12	5.0	neutral or dissatisfied
+2153	Male	66	Business	685	2	3	3	4	0	0.0	neutral or dissatisfied
+115097	Female	21	Business	296	4	5	4	4	19	12.0	satisfied
+63204	Male	39	Business	337	4	5	5	4	5	0.0	satisfied
+113849	Male	50	Business	1363	2	4	5	2	238	232.0	satisfied
+95508	Female	43	Eco Plus	189	2	1	1	2	13	11.0	neutral or dissatisfied
+112350	Male	41	Business	1620	4	2	2	5	7	0.0	satisfied
+20650	Male	46	Eco	552	4	2	3	4	4	0.0	satisfied
+65517	Male	41	Business	1616	4	4	4	5	2	6.0	satisfied
+116988	Female	31	Eco	646	5	4	3	3	0	0.0	neutral or dissatisfied
+116210	Female	53	Eco	404	4	5	3	5	21	13.0	neutral or dissatisfied
+15218	Female	39	Business	3601	2	4	4	3	0	0.0	satisfied
+35387	Female	53	Business	635	2	3	3	5	150	156.0	satisfied
+20002	Male	25	Eco	646	5	5	3	4	13	4.0	satisfied
+102927	Female	20	Eco	317	3	3	4	3	23	14.0	neutral or dissatisfied
+92462	Male	46	Eco	1892	3	4	3	2	0	0.0	neutral or dissatisfied
+70950	Male	10	Eco	612	2	3	3	1	0	0.0	neutral or dissatisfied
+76034	Female	47	Business	2609	3	4	4	5	0	0.0	satisfied
+97177	Male	32	Eco	1357	2	4	3	5	4	0.0	neutral or dissatisfied
+51719	Female	14	Eco	237	2	5	5	2	3	12.0	neutral or dissatisfied
+129201	Female	16	Business	2442	2	3	5	4	0	0.0	satisfied
+35558	Female	53	Eco	950	0	1	1	3	0	0.0	neutral or dissatisfied
+109398	Male	55	Business	2896	1	5	5	3	2	0.0	satisfied
+65351	Female	28	Business	1537	2	5	5	5	0	0.0	satisfied
+102482	Female	49	Eco	197	2	2	3	1	3	0.0	neutral or dissatisfied
+17932	Male	54	Eco Plus	789	1	5	5	1	0	0.0	neutral or dissatisfied
+122276	Female	70	Eco	541	3	3	5	5	0	0.0	neutral or dissatisfied
+57484	Female	25	Eco	782	2	4	3	1	9	19.0	neutral or dissatisfied
+121069	Female	48	Business	951	1	3	3	3	0	0.0	satisfied
+41414	Male	7	Eco	563	2	5	4	2	0	0.0	neutral or dissatisfied
+49839	Male	39	Eco	109	3	3	3	3	0	5.0	neutral or dissatisfied
+48189	Male	79	Eco	414	1	3	3	2	1	0.0	neutral or dissatisfied
+82445	Female	28	Business	502	4	5	5	5	0	0.0	neutral or dissatisfied
+108108	Male	41	Business	990	4	4	4	3	37	38.0	satisfied
+63984	Female	27	Eco Plus	1192	1	4	4	1	0	32.0	neutral or dissatisfied
+105287	Female	59	Business	2869	5	5	5	3	0	1.0	satisfied
+9385	Female	21	Eco	401	5	3	3	5	71	117.0	neutral or dissatisfied
+25265	Male	48	Eco	425	4	1	4	5	0	0.0	satisfied
+119844	Male	53	Eco	1095	5	3	4	3	0	0.0	neutral or dissatisfied
+33840	Female	42	Business	1609	1	2	2	1	12	0.0	neutral or dissatisfied
+81815	Female	48	Eco	1310	1	4	4	1	52	27.0	neutral or dissatisfied
+83524	Male	59	Eco	946	3	3	3	1	0	0.0	satisfied
+78999	Female	53	Business	3804	2	5	5	3	0	0.0	satisfied
+46712	Male	24	Eco	125	0	4	3	2	47	94.0	neutral or dissatisfied
+41188	Male	56	Eco	429	2	3	2	3	35	29.0	neutral or dissatisfied
+5326	Female	42	Business	3004	3	5	5	4	5	14.0	satisfied
+80176	Female	24	Eco	1455	2	1	3	4	0	0.0	neutral or dissatisfied
+46900	Male	28	Business	833	3	3	1	2	0	0.0	satisfied
+89219	Female	17	Eco	1892	1	2	3	1	0	0.0	neutral or dissatisfied
+17928	Male	31	Eco Plus	789	4	4	4	2	0	0.0	neutral or dissatisfied
+55425	Male	60	Business	2254	5	4	4	4	2	0.0	satisfied
+88130	Male	39	Business	444	4	5	5	1	12	16.0	satisfied
+48354	Female	47	Eco	522	5	4	4	2	40	26.0	satisfied
+105905	Male	60	Eco	283	4	4	4	3	20	16.0	neutral or dissatisfied
+60943	Male	13	Business	1529	3	5	5	4	0	0.0	satisfied
+101584	Male	29	Business	1099	1	2	2	3	51	51.0	neutral or dissatisfied
+71388	Female	45	Business	2580	5	5	5	5	0	0.0	satisfied
+77866	Male	44	Business	1262	3	4	4	4	0	0.0	satisfied
+49223	Female	50	Eco	109	1	5	5	2	0	11.0	satisfied
+106530	Female	26	Eco	271	3	5	4	5	100	93.0	neutral or dissatisfied
+28676	Female	27	Business	2777	5	3	2	5	2	0.0	satisfied
+39553	Male	16	Business	2865	2	3	5	5	2	0.0	satisfied
+109597	Female	24	Eco	920	4	4	3	3	0	0.0	neutral or dissatisfied
+62291	Male	34	Business	414	3	5	5	1	2	0.0	neutral or dissatisfied
+40177	Female	30	Business	2154	3	4	4	5	0	0.0	satisfied
+33413	Male	50	Eco	2349	3	4	4	4	0	0.0	satisfied
+127599	Male	21	Eco	1773	3	4	5	4	0	0.0	neutral or dissatisfied
+66723	Male	61	Eco	802	1	3	4	4	0	0.0	neutral or dissatisfied
+73698	Female	32	Business	192	2	3	3	3	0	0.0	neutral or dissatisfied
+27641	Female	22	Eco Plus	937	3	4	3	1	0	0.0	neutral or dissatisfied
+83891	Male	46	Business	1050	0	4	4	2	0	0.0	neutral or dissatisfied
+51662	Female	15	Eco	370	2	3	4	4	3	8.0	neutral or dissatisfied
+19833	Female	29	Eco	413	3	4	4	1	7	14.0	neutral or dissatisfied
+63416	Female	12	Eco	372	4	4	5	5	89	88.0	neutral or dissatisfied
+7645	Male	50	Business	641	2	5	5	1	7	17.0	neutral or dissatisfied
+86002	Male	54	Eco	528	1	3	2	2	0	0.0	neutral or dissatisfied
+64457	Male	69	Eco	989	1	4	5	5	6	3.0	neutral or dissatisfied
+109551	Male	38	Eco	920	1	4	4	3	0	0.0	neutral or dissatisfied
+86553	Female	25	Eco Plus	853	1	4	3	4	0	0.0	neutral or dissatisfied
+17491	Male	26	Eco	352	5	4	4	3	108	99.0	neutral or dissatisfied
+114667	Female	53	Business	2690	3	3	3	5	0	0.0	satisfied
+59149	Male	47	Business	1846	2	4	4	5	62	55.0	satisfied
+74892	Male	42	Business	2475	1	5	5	3	0	0.0	satisfied
+15197	Male	19	Eco	461	3	4	4	4	141	121.0	neutral or dissatisfied
+6867	Male	63	Eco	622	3	5	5	3	10	11.0	neutral or dissatisfied
+111943	Male	18	Eco	533	3	5	4	2	0	0.0	neutral or dissatisfied
+46720	Male	52	Eco	125	3	2	3	3	0	0.0	neutral or dissatisfied
+67966	Male	60	Eco Plus	1464	2	4	4	3	0	3.0	neutral or dissatisfied
+33341	Male	38	Business	2355	2	5	5	3	24	0.0	satisfied
+50319	Male	41	Eco	77	1	2	2	5	0	0.0	satisfied
+82927	Male	41	Business	2563	2	3	3	3	0	0.0	satisfied
+14562	Female	15	Eco	986	2	5	4	1	0	6.0	neutral or dissatisfied
+108335	Female	49	Eco	1750	5	4	2	1	132	117.0	neutral or dissatisfied
+97959	Male	18	Eco	793	4	5	4	3	91	71.0	satisfied
+1026	Female	39	Eco	229	5	5	2	5	0	0.0	satisfied
+26910	Female	25	Business	1874	1	4	5	2	0	0.0	neutral or dissatisfied
+14054	Male	28	Business	319	5	4	4	4	0	0.0	satisfied
+109458	Female	37	Business	2571	3	5	5	5	0	0.0	satisfied
+51772	Female	31	Eco	261	3	4	4	3	87	75.0	neutral or dissatisfied
+15019	Female	32	Eco	557	3	4	5	3	81	63.0	neutral or dissatisfied
+23664	Female	25	Eco	196	2	5	1	5	0	5.0	neutral or dissatisfied
+6731	Male	55	Business	3934	3	4	4	3	0	0.0	satisfied
+57753	Male	51	Business	2704	4	4	4	5	60	75.0	satisfied
+29788	Female	40	Business	2334	1	5	5	2	0	0.0	satisfied
+28336	Male	25	Business	3848	1	2	2	4	0	0.0	satisfied
+2878	Female	70	Eco	409	3	1	5	3	0	14.0	neutral or dissatisfied
+81675	Female	55	Eco	907	3	2	2	3	19	11.0	neutral or dissatisfied
+50905	Male	53	Eco	262	1	1	1	5	70	55.0	neutral or dissatisfied
+90850	Male	73	Business	2141	1	1	2	4	0	0.0	neutral or dissatisfied
+29340	Female	32	Eco Plus	859	0	4	4	3	0	0.0	satisfied
+68731	Male	30	Eco Plus	237	1	3	3	4	0	0.0	neutral or dissatisfied
+115978	Male	19	Eco	308	4	5	4	5	91	92.0	neutral or dissatisfied
+29829	Male	33	Business	3679	2	5	2	5	0	0.0	satisfied
+82401	Female	13	Eco	501	3	5	4	2	0	0.0	neutral or dissatisfied
+80083	Male	53	Eco Plus	550	4	3	3	3	0	0.0	satisfied
+42783	Female	31	Eco	1118	1	4	4	2	0	20.0	neutral or dissatisfied
+39020	Male	62	Business	3179	1	4	4	4	0	0.0	satisfied
+46111	Male	29	Eco	1085	3	4	5	2	8	11.0	neutral or dissatisfied
+66327	Male	57	Business	2807	1	5	5	4	0	7.0	satisfied
+43012	Male	34	Business	3802	0	2	2	2	0	0.0	satisfied
+82776	Male	45	Eco	926	3	3	4	5	26	44.0	neutral or dissatisfied
+48215	Female	65	Eco	192	1	2	2	3	0	0.0	neutral or dissatisfied
+57441	Female	48	Business	235	5	2	2	4	0	0.0	neutral or dissatisfied
+55928	Female	8	Eco	733	4	1	2	3	0	0.0	neutral or dissatisfied
+98446	Male	36	Eco	814	1	5	5	5	32	12.0	neutral or dissatisfied
+121273	Female	48	Business	2075	4	4	4	4	0	0.0	satisfied
+59385	Female	10	Eco	2338	3	4	5	5	1	0.0	neutral or dissatisfied
+27078	Male	24	Eco	834	4	5	1	5	14	0.0	satisfied
+104661	Male	52	Business	1778	4	3	3	5	4	7.0	satisfied
+111483	Male	43	Eco	1052	4	2	1	4	0	0.0	neutral or dissatisfied
+11558	Female	21	Business	657	2	4	4	5	6	0.0	satisfied
+83673	Female	24	Eco	577	3	3	2	2	0	0.0	neutral or dissatisfied
+120382	Male	40	Business	449	4	4	4	3	4	0.0	satisfied
+82170	Female	8	Eco	237	1	4	4	2	0	0.0	neutral or dissatisfied
+117397	Female	40	Business	544	4	4	4	5	0	0.0	satisfied
+59357	Male	41	Business	2556	4	5	5	4	0	0.0	satisfied
+91983	Female	67	Eco Plus	2475	4	5	5	4	0	0.0	neutral or dissatisfied
+119617	Male	40	Business	3034	3	4	4	4	8	28.0	satisfied
+90639	Female	51	Business	366	1	4	4	4	0	0.0	satisfied
+59638	Female	59	Business	956	1	2	2	1	1	13.0	neutral or dissatisfied
+119074	Male	29	Business	2218	2	5	4	3	0	0.0	satisfied
+13395	Male	70	Eco	456	0	4	4	4	19	45.0	satisfied
+108871	Male	12	Eco Plus	1892	4	2	2	5	28	45.0	neutral or dissatisfied
+104029	Male	26	Business	1262	0	4	4	4	9	0.0	satisfied
+12025	Male	41	Business	3423	3	5	5	1	0	0.0	satisfied
+42755	Male	60	Business	493	4	3	3	3	0	0.0	satisfied
+32936	Male	39	Eco	163	3	5	4	1	0	0.0	neutral or dissatisfied
+53978	Female	68	Eco	1117	3	5	5	4	7	0.0	neutral or dissatisfied
+70029	Male	32	Business	2187	2	4	4	3	0	0.0	satisfied
+96407	Male	18	Eco	1342	4	3	5	3	0	0.0	neutral or dissatisfied
+127129	Male	15	Eco	304	3	4	4	2	0	0.0	neutral or dissatisfied
+113946	Female	43	Business	1750	1	4	4	5	0	7.0	satisfied
+40606	Male	49	Eco	216	0	3	4	3	0	0.0	neutral or dissatisfied
+7742	Male	25	Eco	489	3	5	4	3	8	14.0	neutral or dissatisfied
+128529	Female	50	Eco	370	2	4	4	3	0	0.0	neutral or dissatisfied
+80556	Female	39	Business	1747	2	4	4	4	132	123.0	satisfied
+22155	Female	33	Business	773	2	2	1	4	140	129.0	satisfied
+56314	Male	17	Business	200	3	3	3	2	40	27.0	neutral or dissatisfied
+82206	Male	41	Business	405	1	1	1	4	0	5.0	satisfied
+68344	Male	31	Business	1598	5	5	4	4	0	0.0	satisfied
+18464	Female	39	Business	201	3	5	1	1	0	0.0	satisfied
+129310	Male	64	Business	2475	3	5	5	3	4	0.0	satisfied
+70613	Male	52	Business	3935	1	4	4	3	0	25.0	satisfied
+8558	Female	30	Business	2657	4	4	3	1	8	7.0	neutral or dissatisfied
+86840	Female	42	Eco	292	2	5	5	5	32	29.0	satisfied
+122170	Female	48	Business	544	2	4	4	5	62	46.0	satisfied
+24839	Male	29	Eco	861	1	4	4	4	0	0.0	neutral or dissatisfied
+87935	Female	23	Eco	271	5	4	5	3	62	84.0	satisfied
+10735	Male	74	Eco	134	5	3	2	2	43	41.0	neutral or dissatisfied
+118083	Male	60	Business	1276	1	3	3	2	10	0.0	neutral or dissatisfied
+15189	Female	46	Business	3185	5	2	2	1	0	0.0	neutral or dissatisfied
+116832	Male	55	Business	451	1	4	4	3	0	2.0	satisfied
+99415	Male	41	Business	1981	4	5	5	4	0	0.0	satisfied
+111821	Male	59	Business	1605	2	2	2	4	41	19.0	neutral or dissatisfied
+60089	Male	57	Business	1005	4	5	5	5	3	0.0	satisfied
+51644	Female	36	Eco	455	1	3	3	3	0	0.0	neutral or dissatisfied
+129771	Male	16	Eco	308	3	5	4	1	2	0.0	neutral or dissatisfied
+5412	Female	54	Business	812	4	4	4	5	0	0.0	satisfied
+98444	Female	38	Eco	414	3	5	1	3	17	2.0	neutral or dissatisfied
+39113	Male	36	Eco	190	2	1	3	3	0	0.0	satisfied
+36518	Female	25	Business	1197	3	4	1	5	0	5.0	satisfied
+119576	Female	55	Eco Plus	814	3	3	3	1	25	19.0	neutral or dissatisfied
+57227	Female	40	Eco	1514	2	2	3	1	0	0.0	neutral or dissatisfied
+107365	Female	21	Eco	632	1	5	5	2	9		neutral or dissatisfied
+233	Female	38	Business	213	4	3	4	1	0	0.0	neutral or dissatisfied
+70295	Female	10	Eco	852	2	5	4	4	1	1.0	neutral or dissatisfied
+110124	Female	60	Business	1056	5	4	3	4	214	210.0	satisfied
+46382	Female	45	Eco	1013	3	2	4	4	0	0.0	neutral or dissatisfied
+121254	Male	54	Eco	575	1	2	4	2	0	8.0	neutral or dissatisfied
+92891	Male	51	Business	3236	4	5	3	4	0	13.0	satisfied
+57816	Male	44	Business	2764	5	2	2	3	8	15.0	satisfied
+36109	Female	46	Eco Plus	399	3	4	4	3	0	0.0	neutral or dissatisfied
+1770	Male	20	Business	408	5	5	4	3	0	0.0	satisfied
+70400	Female	44	Business	1162	4	4	4	2	0	4.0	satisfied
+75299	Male	36	Eco Plus	1744	2	2	4	1	0	0.0	neutral or dissatisfied
+121885	Female	13	Eco	366	4	4	4	5	63	47.0	neutral or dissatisfied
+93772	Male	38	Eco Plus	368	3	4	3	2	0	0.0	neutral or dissatisfied
+15078	Female	33	Business	239	1	4	4	1	0	0.0	satisfied
+17597	Male	63	Eco	695	2	4	3	2	7	32.0	neutral or dissatisfied
+4927	Female	60	Business	1020	4	5	5	5	5	0.0	satisfied
+32994	Female	62	Eco	163	3	1	3	2	0	0.0	neutral or dissatisfied
+8213	Female	50	Eco	125	1	3	3	4	0	0.0	neutral or dissatisfied
+53073	Female	24	Eco Plus	1208	5	4	4	4	1	0.0	satisfied
+19789	Female	15	Eco	667	3	5	4	5	35	35.0	neutral or dissatisfied
+84270	Male	34	Business	334	4	3	3	2	0	0.0	neutral or dissatisfied
+74151	Female	36	Business	2046	1	4	4	2	0	62.0	neutral or dissatisfied
+117893	Female	50	Business	1566	4	4	4	3	0	0.0	satisfied
+15249	Male	19	Eco	445	2	3	3	2	2	0.0	satisfied
+114937	Male	52	Business	2590	4	4	4	5	0	0.0	satisfied
+85861	Male	50	Business	2136	4	5	5	3	1	0.0	satisfied
+17158	Female	26	Eco	643	1	3	3	1	0	0.0	neutral or dissatisfied
+128028	Female	49	Business	1440	2	4	5	5	15	3.0	neutral or dissatisfied
+3109	Male	54	Eco Plus	594	2	2	4	4	0	0.0	neutral or dissatisfied
+6332	Male	27	Business	296	5	5	5	2	28	51.0	satisfied
+129473	Male	60	Business	2611	4	4	4	4	17	10.0	satisfied
+70511	Male	10	Eco	867	4	4	5	4	0	0.0	neutral or dissatisfied
+8529	Female	15	Eco	862	1	4	5	4	0	1.0	neutral or dissatisfied
+44101	Female	20	Eco	257	3	3	4	3	6	0.0	neutral or dissatisfied
+20031	Male	52	Business	2398	2	4	4	5	109	100.0	satisfied
+2103	Male	60	Eco	812	1	1	2	2	38	22.0	neutral or dissatisfied
+33484	Male	44	Business	2496	4	4	4	3	0	0.0	satisfied
+41094	Female	50	Eco	140	1	5	5	4	71	58.0	satisfied
+76419	Male	40	Business	3142	4	5	4	4	145	147.0	satisfied
+107120	Female	23	Eco	842	1	4	5	1	0	0.0	neutral or dissatisfied
+109543	Female	30	Eco	861	3	2	3	4	26	14.0	neutral or dissatisfied
+86687	Male	51	Business	1747	3	2	5	3	10	0.0	neutral or dissatisfied
+106144	Female	58	Eco	302	1	2	2	3	17	3.0	neutral or dissatisfied
+126649	Male	46	Eco	602	5	5	5	2	0	0.0	satisfied
+5451	Male	52	Business	265	4	3	3	3	97	123.0	neutral or dissatisfied
+99445	Male	20	Business	283	5	5	5	5	13	8.0	satisfied
+44102	Male	46	Business	473	1	5	5	3	0	0.0	satisfied
+81994	Male	46	Eco	1253	3	4	3	2	0	0.0	neutral or dissatisfied
+54677	Female	46	Business	2758	4	4	4	5	0	0.0	satisfied
+32338	Male	56	Business	3344	0	2	2	5	0	2.0	satisfied
+56855	Male	54	Business	2565	2	5	5	5	0	0.0	neutral or dissatisfied
+5993	Female	55	Business	3494	5	3	3	5	1	0.0	satisfied
+100442	Female	27	Business	780	4	4	4	4	26	23.0	neutral or dissatisfied
+74164	Male	52	Eco	721	0	5	4	5	0	0.0	neutral or dissatisfied
+59220	Male	18	Eco	1440	1	3	4	5	3	0.0	neutral or dissatisfied
+47033	Female	48	Business	2624	3	4	4	1	0	0.0	satisfied
+51724	Male	66	Eco	493	2	5	5	5	15	0.0	neutral or dissatisfied
+107246	Male	42	Business	307	4	5	5	3	19	11.0	satisfied
+102045	Male	43	Business	2864	4	1	1	1	8	0.0	neutral or dissatisfied
+80996	Male	36	Business	2614	4	1	1	2	9	3.0	neutral or dissatisfied
+55696	Male	50	Business	2633	2	3	3	4	0	3.0	satisfied
+4705	Female	45	Eco	489	2	3	3	2	0	0.0	neutral or dissatisfied
+124533	Female	45	Business	3139	5	2	2	2	0	0.0	neutral or dissatisfied
+89236	Female	56	Business	2139	3	5	5	4	38	25.0	satisfied
+27404	Male	42	Eco	671	1	1	2	4	60	71.0	satisfied
+66299	Female	58	Business	1578	2	4	4	4	0	0.0	satisfied
+90250	Male	9	Eco	1121	3	4	4	1	0	0.0	neutral or dissatisfied
+69604	Male	60	Eco	2475	1	5	2	5	15	79.0	neutral or dissatisfied
+62231	Female	52	Eco	2454	1	4	4	4	0	0.0	neutral or dissatisfied
+127414	Male	50	Eco	872	3	4	4	3	0	0.0	neutral or dissatisfied
+83287	Male	12	Eco	1979	2	4	5	1	0	29.0	neutral or dissatisfied
+62159	Female	50	Eco	2425	5	2	2	2	2	0.0	neutral or dissatisfied
+89936	Male	59	Eco	1306	2	3	4	5	0	0.0	neutral or dissatisfied
+92960	Female	21	Business	1694	4	3	5	2	0	0.0	satisfied
+96429	Male	58	Business	302	1	3	3	5	0	0.0	neutral or dissatisfied
+20254	Male	51	Business	2048	2	3	3	1	26	23.0	neutral or dissatisfied
+80034	Male	21	Eco	950	1	3	2	4	0	34.0	neutral or dissatisfied
+120984	Male	44	Business	861	2	4	4	4	0	3.0	neutral or dissatisfied
+58651	Female	23	Eco	467	2	2	3	2	7	0.0	neutral or dissatisfied
+45129	Female	39	Business	174	3	3	3	5	0	7.0	neutral or dissatisfied
+64820	Female	30	Business	3218	5	3	3	2	16	16.0	neutral or dissatisfied
+22529	Female	26	Eco Plus	143	4	3	3	4	12	2.0	satisfied
+117917	Female	24	Eco	255	4	5	5	1	0	2.0	satisfied
+9639	Male	66	Business	284	3	2	2	3	0	0.0	neutral or dissatisfied
+91209	Female	44	Eco	404	3	3	3	1	7	0.0	neutral or dissatisfied
+61396	Female	38	Eco	279	4	2	5	5	10	0.0	satisfied
+12717	Female	38	Business	1884	1	4	4	5	0	0.0	satisfied
+82915	Male	24	Eco	594	4	3	2	2	0	0.0	neutral or dissatisfied
+120263	Female	42	Eco	237	3	3	3	1	93	123.0	neutral or dissatisfied
+108065	Male	58	Business	849	5	4	4	4	0	0.0	satisfied
+122726	Female	55	Business	3136	4	4	4	3	56	61.0	satisfied
+24852	Male	71	Eco Plus	991	1	4	3	1	3	0.0	neutral or dissatisfied
+117853	Female	47	Business	2133	1	4	4	5	26	18.0	satisfied
+81119	Male	52	Business	3925	5	3	3	4	0	0.0	satisfied
+16367	Male	18	Eco	319	4	3	4	3	0	0.0	neutral or dissatisfied
+44186	Male	33	Eco	157	5	3	2	5	30	49.0	satisfied
+113137	Male	35	Eco Plus	543	3	3	4	3	48	42.0	neutral or dissatisfied
+108721	Male	29	Business	2778	2	4	4	4	114	95.0	satisfied
+93342	Male	57	Business	3882	5	4	4	3	1	0.0	satisfied
+75321	Female	46	Business	2556	2	4	3	5	4	10.0	satisfied
+49436	Female	39	Business	209	5	3	4	1	0	2.0	satisfied
+65748	Female	62	Eco	936	0	3	3	3	0	0.0	satisfied
+102057	Female	59	Business	236	3	2	2	4	5	0.0	neutral or dissatisfied
+39468	Male	67	Eco Plus	129	1	4	4	2	0	0.0	neutral or dissatisfied
+28492	Female	20	Eco	2846	2	5	3	3	0	0.0	neutral or dissatisfied
+64793	Female	24	Eco	247	4	4	4	5	5	0.0	satisfied
+18513	Female	55	Business	2187	0	5	2	5	277	275.0	satisfied
+8799	Female	22	Eco	522	5	5	4	4	0	0.0	satisfied
+92140	Male	9	Eco	1576	4	3	4	1	0	0.0	neutral or dissatisfied
+93211	Female	56	Eco	1756	1	5	5	2	9	40.0	neutral or dissatisfied
+66112	Male	47	Business	583	2	3	3	1	1	0.0	neutral or dissatisfied
+108771	Male	44	Business	3548	4	4	4	4	0	8.0	satisfied
+35164	Female	17	Eco	944	4	4	2	5	0	0.0	satisfied
+48375	Female	44	Eco	522	2	3	3	4	10	6.0	neutral or dissatisfied
+46358	Female	25	Eco	1013	2	3	2	5	9	29.0	neutral or dissatisfied
+128508	Male	63	Eco	304	1	4	5	5	0	2.0	neutral or dissatisfied
+98704	Female	49	Business	2234	1	2	2	3	0	0.0	satisfied
+18274	Male	64	Eco Plus	179	4	5	3	5	0	0.0	satisfied
+20972	Female	33	Eco	689	4	4	5	2	0	0.0	neutral or dissatisfied
+79500	Female	22	Business	2317	2	4	5	4	3	9.0	satisfied
+93098	Male	72	Business	2162	5	3	3	3	22	14.0	neutral or dissatisfied
+36733	Female	45	Business	1754	3	3	3	5	0	0.0	satisfied
+45812	Male	38	Eco	391	4	4	4	5	0	0.0	neutral or dissatisfied
+65598	Female	54	Business	175	4	5	5	5	0	0.0	neutral or dissatisfied
+61803	Male	54	Eco	1379	1	4	5	1	11	4.0	neutral or dissatisfied
+36818	Male	33	Eco Plus	2300	4	3	4	2	23	46.0	neutral or dissatisfied
+32419	Female	51	Eco	201	1	1	1	2	8	14.0	neutral or dissatisfied
+57621	Female	74	Business	200	3	4	4	5	18	79.0	satisfied
+7577	Female	59	Business	594	3	4	4	5	0	0.0	satisfied
+40216	Female	21	Business	358	2	4	4	3	0	0.0	neutral or dissatisfied
+89656	Female	32	Eco	950	5	3	4	3	14	8.0	neutral or dissatisfied
+77601	Female	47	Business	1561	5	4	4	4	0	0.0	satisfied
+13121	Female	45	Business	427	4	2	2	1	0	0.0	neutral or dissatisfied
+15903	Female	36	Business	1663	5	3	3	3	0	0.0	satisfied
+24590	Male	25	Eco	526	1	2	4	2	0	57.0	neutral or dissatisfied
+39616	Male	48	Eco	965	1	3	3	2	0	0.0	neutral or dissatisfied
+31853	Male	34	Eco	2677	0	3	5	5	0	0.0	satisfied
+62199	Female	8	Eco	2454	3	3	3	1	0	0.0	neutral or dissatisfied
+70191	Male	60	Business	2159	0	5	5	5	0	0.0	satisfied
+108648	Male	9	Eco	762	2	2	2	4	51		neutral or dissatisfied
+30969	Female	41	Eco Plus	1024	2	4	4	4	37	55.0	satisfied
+77620	Female	24	Business	2748	3	3	3	3	15	7.0	neutral or dissatisfied
+83491	Female	47	Business	946	5	4	4	5	0	0.0	satisfied
+128941	Male	43	Business	3489	4	5	5	3	0	0.0	satisfied
+22663	Male	49	Business	589	4	4	4	3	9	0.0	satisfied
+78836	Female	41	Eco	554	4	4	5	2	0	0.0	neutral or dissatisfied
+85042	Female	24	Business	731	0	5	4	1	10	19.0	satisfied
+36786	Male	80	Eco	1111	3	4	1	3	0	0.0	satisfied
+43842	Male	27	Eco	174	3	3	1	4	0	0.0	neutral or dissatisfied
+120292	Female	34	Eco	1576	4	5	5	5	0	0.0	neutral or dissatisfied
+70616	Male	13	Eco	1217	0	3	4	2	0	0.0	neutral or dissatisfied
+108944	Male	29	Eco Plus	1066	1	3	4	4	129	119.0	neutral or dissatisfied
+109590	Female	55	Business	1827	3	5	5	5	0	0.0	satisfied
+29471	Female	42	Business	1216	4	2	1	4	0	2.0	neutral or dissatisfied
+10953	Female	27	Eco	191	3	4	4	4	24	18.0	neutral or dissatisfied
+87170	Male	45	Business	2920	4	4	4	4	9	1.0	satisfied
+40114	Male	24	Eco	368	0	5	5	4	5	5.0	satisfied
+60959	Male	41	Business	1981	3	1	1	1	10	6.0	neutral or dissatisfied
+286	Female	41	Business	802	3	5	5	4	0	0.0	satisfied
+99504	Male	38	Eco	307	1	4	5	4	0	6.0	neutral or dissatisfied
+118938	Male	67	Business	1618	1	3	3	2	0	7.0	neutral or dissatisfied
+28296	Male	37	Business	2061	4	4	4	3	0	0.0	satisfied
+101005	Male	49	Business	2635	5	4	4	5	0	0.0	satisfied
+51263	Male	50	Eco Plus	89	3	1	3	5	0	11.0	satisfied
+1507	Male	51	Business	587	5	4	4	3	0	0.0	satisfied
+72911	Male	51	Business	1897	1	5	5	5	0	0.0	satisfied
+83439	Male	22	Eco	632	2	3	3	4	0	0.0	neutral or dissatisfied
+39694	Male	34	Eco	1463	4	5	5	3	0	0.0	neutral or dissatisfied
+98976	Male	68	Eco	569	2	5	4	3	33	28.0	neutral or dissatisfied
+28365	Male	57	Eco	763	3	2	3	5	0	34.0	satisfied
+54710	Male	52	Business	454	3	4	4	1	0	1.0	satisfied
+65308	Male	40	Business	631	0	5	3	1	16	16.0	neutral or dissatisfied
+52434	Female	64	Eco	455	2	4	4	5	0	0.0	neutral or dissatisfied
+36689	Female	65	Eco	1121	2	1	4	3	6	4.0	neutral or dissatisfied
+12776	Male	50	Eco Plus	721	2	3	3	5	26	16.0	neutral or dissatisfied
+94201	Female	20	Business	239	5	4	5	1	0	1.0	satisfied
+81388	Female	28	Eco	874	2	3	2	2	0	0.0	neutral or dissatisfied
+116463	Male	15	Eco	447	1	4	4	2	0	0.0	neutral or dissatisfied
+66179	Male	21	Business	550	5	4	5	4	25	18.0	satisfied
+88102	Female	26	Business	1947	4	4	5	5	493	485.0	satisfied
+26949	Female	17	Eco	2402	5	3	4	1	0	0.0	satisfied
+124725	Female	64	Eco	399	0	1	1	1	0	0.0	satisfied
+115731	Female	44	Eco	446	4	3	3	1	1	0.0	neutral or dissatisfied
+99559	Female	47	Business	829	1	5	5	4	28	27.0	satisfied
+1307	Male	53	Business	2935	5	5	5	3	3	2.0	satisfied
+79670	Male	58	Eco	760	3	2	2	1	72	60.0	neutral or dissatisfied
+114149	Male	48	Business	1975	2	3	3	2	0	0.0	neutral or dissatisfied
+13103	Female	44	Business	3529	4	4	4	5	0	0.0	satisfied
+59222	Male	60	Business	1440	3	4	4	3	26	31.0	satisfied
+94357	Male	51	Business	3490	3	5	5	4	0	0.0	satisfied
+97449	Male	49	Business	756	3	4	4	5	9	0.0	satisfied
+125235	Female	14	Eco	1149	3	3	4	2	6	57.0	neutral or dissatisfied
+113769	Female	19	Eco	236	0	3	3	4	0	0.0	neutral or dissatisfied
+36549	Female	24	Eco	1249	2	2	2	2	0	0.0	neutral or dissatisfied
+108169	Female	50	Eco	1166	5	4	4	1	5	0.0	neutral or dissatisfied
+94873	Male	39	Eco	189	1	3	4	3	1	2.0	neutral or dissatisfied
+123289	Male	21	Eco	650	0	4	4	2	0	0.0	satisfied
+20734	Female	30	Eco Plus	765	1	1	3	2	0	0.0	neutral or dissatisfied
+33889	Male	7	Eco Plus	1105	4	4	2	2	6	0.0	neutral or dissatisfied
+74146	Male	40	Eco	592	2	4	4	1	0	0.0	neutral or dissatisfied
+55240	Male	50	Business	609	4	1	1	4	14	27.0	neutral or dissatisfied
+23104	Female	28	Business	223	3	3	2	4	0	2.0	satisfied
+42011	Male	49	Business	3283	5	5	5	4	0	0.0	satisfied
+115119	Male	58	Business	372	2	4	4	5	13	10.0	satisfied
+101659	Male	23	Business	1059	0	3	4	3	5	0.0	satisfied
+93261	Male	48	Business	2923	5	4	4	4	6	0.0	satisfied
+106610	Female	23	Eco	589	1	5	4	2	6	0.0	neutral or dissatisfied
+91460	Male	56	Business	859	3	5	5	4	0	5.0	satisfied
+44817	Female	33	Eco Plus	802	3	3	4	4	3	7.0	neutral or dissatisfied
+115610	Male	39	Business	371	5	3	3	1	7	7.0	neutral or dissatisfied
+60041	Female	25	Business	997	4	4	4	4	41	30.0	satisfied
+92898	Female	42	Business	134	4	5	4	5	0	0.0	satisfied
+31018	Female	56	Eco	391	1	4	4	1	72	62.0	neutral or dissatisfied
+81392	Female	20	Eco	748	5	4	4	5	0	0.0	satisfied
+111950	Male	29	Business	3484	1	5	4	5	0	0.0	satisfied
+80663	Female	17	Business	821	4	3	3	1	0	0.0	neutral or dissatisfied
+107035	Female	40	Business	480	5	4	4	5	0	0.0	satisfied
+121308	Female	18	Eco	1009	2	5	4	4	0	0.0	neutral or dissatisfied
+123342	Female	23	Eco Plus	328	3	2	3	3	32	28.0	neutral or dissatisfied
+32903	Female	29	Eco	101	4	2	3	3	0	0.0	neutral or dissatisfied
+17667	Female	19	Eco Plus	1008	5	2	2	1	0	0.0	satisfied
+6464	Female	44	Eco Plus	296	2	2	2	2	11	11.0	neutral or dissatisfied
+101707	Female	18	Business	1624	5	4	4	4	0	0.0	satisfied
+7978	Female	49	Business	3616	2	4	4	4	0	0.0	satisfied
+110803	Male	33	Eco	1105	3	4	5	4	0	11.0	neutral or dissatisfied
+95617	Female	55	Eco	484	1	4	4	3	4	0.0	satisfied
+60591	Female	27	Eco	1558	1	5	4	1	1	0.0	neutral or dissatisfied
+54418	Female	42	Business	3632	3	5	5	2	0	0.0	satisfied
+124866	Male	18	Eco Plus	280	4	4	4	3	0	0.0	neutral or dissatisfied
+51574	Female	20	Eco	451	5	2	4	4	0	0.0	satisfied
+114082	Female	80	Business	2422	5	4	4	4	0	0.0	satisfied
+35331	Female	62	Eco	1076	5	2	4	3	332	336.0	neutral or dissatisfied
+70468	Male	59	Business	2980	5	4	4	3	0	29.0	satisfied
+119099	Male	47	Business	1107	3	4	4	3	0	0.0	satisfied
+110397	Male	27	Eco	925	3	3	4	5	11	11.0	neutral or dissatisfied
+108193	Male	55	Business	1624	4	5	5	3	0	0.0	satisfied
+29278	Male	54	Business	3995	1	3	3	4	0	0.0	neutral or dissatisfied
+98147	Female	52	Business	562	3	5	5	3	26	21.0	satisfied
+97689	Female	27	Eco Plus	491	3	3	4	1	15	11.0	neutral or dissatisfied
+20805	Male	50	Eco	534	2	4	3	5	0	0.0	neutral or dissatisfied
+30441	Male	58	Business	3783	3	3	3	5	0	13.0	satisfied
+62128	Female	25	Business	2454	5	3	5	5	0	0.0	satisfied
+50959	Male	70	Eco	373	3	4	4	1	0	0.0	neutral or dissatisfied
+3920	Male	9	Eco	213	1	5	4	5	0	0.0	neutral or dissatisfied
+22989	Female	62	Eco	817	5	2	2	3	0	0.0	satisfied
+111036	Male	72	Eco	319	3	3	3	4	14	4.0	neutral or dissatisfied
+34805	Male	13	Eco	301	1	4	3	4	0	0.0	neutral or dissatisfied
+68068	Female	23	Business	813	4	4	4	5	0	0.0	satisfied
+117139	Male	29	Eco	370	4	5	3	1	9	0.0	neutral or dissatisfied
+118651	Female	46	Eco	368	5	2	2	4	2	7.0	neutral or dissatisfied
+16985	Male	40	Eco	610	5	4	1	4	27	47.0	satisfied
+85072	Male	23	Business	3801	3	5	5	5	0	0.0	satisfied
+15670	Male	45	Eco	617	2	4	2	4	0	0.0	satisfied
+68137	Male	54	Eco Plus	813	5	3	4	1	7	4.0	neutral or dissatisfied
+123164	Female	54	Business	468	1	3	3	5	1	12.0	satisfied
+36845	Male	35	Eco	369	5	5	5	5	0	0.0	satisfied
+17451	Male	60	Eco Plus	351	4	5	4	5	0	0.0	satisfied
+45594	Female	62	Eco	313	2	2	2	3	0	21.0	neutral or dissatisfied
+123709	Female	59	Eco	214	0	1	1	1	0	0.0	neutral or dissatisfied
+118741	Male	54	Eco	304	3	5	5	3	13	6.0	neutral or dissatisfied
+46265	Male	28	Eco	594	1	2	4	4	36	52.0	neutral or dissatisfied
+103439	Female	56	Business	393	1	3	3	3	14	17.0	neutral or dissatisfied
+117757	Male	21	Business	1670	2	3	4	3	125	128.0	neutral or dissatisfied
+23043	Female	44	Eco	833	4	5	5	5	0	0.0	satisfied
+45009	Female	27	Eco	118	2	1	3	5	0	0.0	neutral or dissatisfied
+10869	Male	37	Eco	316	2	2	2	2	55	48.0	neutral or dissatisfied
+113642	Male	34	Eco	223	2	4	4	3	32	46.0	neutral or dissatisfied
+36913	Female	19	Eco	740	3	1	5	3	0	0.0	neutral or dissatisfied
+9209	Female	65	Business	100	2	4	2	4	0	0.0	neutral or dissatisfied
+110354	Female	60	Business	3207	3	5	5	5	102	97.0	satisfied
+102344	Female	54	Business	236	4	2	2	3	3	0.0	neutral or dissatisfied
+66245	Female	10	Eco	550	3	4	4	4	18	13.0	neutral or dissatisfied
+2852	Female	54	Business	491	2	4	4	1	13	29.0	neutral or dissatisfied
+125304	Female	17	Business	3892	2	3	3	2	1	0.0	neutral or dissatisfied
+94889	Female	51	Eco	562	4	5	5	1	12	11.0	satisfied
+119911	Female	50	Business	1009	5	5	5	3	0	0.0	satisfied
+129586	Male	58	Business	2068	2	2	2	4	0	0.0	neutral or dissatisfied
+58194	Female	30	Business	3923	3	4	3	3	1	0.0	neutral or dissatisfied
+78323	Male	56	Business	1547	2	2	2	5	34	18.0	satisfied
+51948	Male	30	Business	347	3	3	3	4	0	0.0	neutral or dissatisfied
+50288	Female	47	Eco	199	4	3	3	4	0	0.0	neutral or dissatisfied
+9685	Male	22	Eco	212	1	4	4	5	9	11.0	neutral or dissatisfied
+90835	Male	48	Business	223	1	4	4	5	0	5.0	neutral or dissatisfied
+29806	Female	27	Eco	539	2	3	5	5	0	0.0	neutral or dissatisfied
+127821	Male	60	Eco	1262	1	4	4	5	0	0.0	neutral or dissatisfied
+100724	Female	40	Business	3984	2	5	5	3	12	4.0	satisfied
+104066	Male	30	Eco Plus	1044	4	4	3	4	15	12.0	neutral or dissatisfied
+45221	Male	24	Business	3090	1	1	1	3	10	4.0	neutral or dissatisfied
+96106	Male	66	Eco	1235	0	3	5	4	0	0.0	satisfied
+5168	Female	56	Business	383	3	3	3	1	0	0.0	neutral or dissatisfied
+85301	Female	70	Eco	874	1	3	2	4	0	12.0	neutral or dissatisfied
+27576	Male	55	Eco	697	2	5	4	2	0	0.0	neutral or dissatisfied
+10806	Female	17	Business	312	4	4	4	1	29	29.0	neutral or dissatisfied
+82950	Male	46	Business	1084	1	2	2	4	0	0.0	neutral or dissatisfied
+68820	Male	24	Business	861	1	5	5	2	0	0.0	satisfied
+41932	Female	59	Eco	129	0	2	2	4	0	3.0	neutral or dissatisfied
+94120	Male	18	Business	189	3	4	1	3	1	2.0	neutral or dissatisfied
+19301	Female	55	Eco	299	3	5	3	3	136	156.0	neutral or dissatisfied
+17606	Male	46	Eco	196	2	3	4	5	0	0.0	satisfied
+17961	Male	26	Eco	460	5	5	5	5	0	0.0	satisfied
+28871	Female	22	Eco	605	0	5	3	4	0	0.0	satisfied
+56733	Male	62	Eco	937	2	5	4	5	0	0.0	neutral or dissatisfied
+59118	Male	20	Eco	1846	4	2	3	4	40	46.0	neutral or dissatisfied
+90580	Male	28	Business	404	1	4	4	4	31	20.0	satisfied
+104013	Female	57	Eco	1334	1	3	3	4	3	0.0	neutral or dissatisfied
+58434	Female	9	Eco	473	1	5	2	1	14	5.0	neutral or dissatisfied
+62768	Female	29	Business	2486	2	2	3	2	0	14.0	neutral or dissatisfied
+37157	Male	54	Business	1797	3	4	4	4	60	55.0	satisfied
+43179	Female	48	Eco	282	4	4	4	4	64	69.0	satisfied
+104829	Female	47	Business	472	4	5	5	3	11	0.0	satisfied
+53842	Female	40	Eco	191	4	3	3	4	8	0.0	satisfied
+16606	Female	28	Eco	1008	2	3	2	1	0	0.0	neutral or dissatisfied
+126600	Male	27	Business	1337	1	4	4	5	0	0.0	satisfied
+74144	Male	59	Business	592	4	4	4	3	0	0.0	satisfied
+8920	Male	28	Eco	661	1	3	3	3	35	59.0	neutral or dissatisfied
+106271	Female	41	Business	604	3	4	4	5	0	0.0	satisfied
+125172	Male	51	Eco	1089	4	5	1	2	0	32.0	neutral or dissatisfied
+62313	Male	55	Business	3660	1	3	3	4	0	0.0	neutral or dissatisfied
+46105	Male	29	Business	1623	4	4	4	5	0	0.0	satisfied
+77477	Female	35	Business	2125	4	5	5	2	3	3.0	neutral or dissatisfied
+59887	Male	39	Business	1023	2	5	5	5	4	0.0	satisfied
+10298	Female	49	Business	316	1	4	4	4	0	1.0	neutral or dissatisfied
+122646	Male	53	Business	3648	4	2	2	2	42	25.0	neutral or dissatisfied
+119398	Male	54	Business	2436	5	5	5	4	0	0.0	satisfied
+8223	Female	44	Eco	402	0	2	2	4	0	0.0	satisfied
+514	Male	41	Business	134	5	5	3	4	0	0.0	satisfied
+103577	Female	35	Eco	689	1	5	4	1	0	1.0	neutral or dissatisfied
+80697	Male	49	Business	3732	1	4	4	4	0	0.0	satisfied
+129555	Male	65	Eco	2342	2	2	4	2	0	1.0	neutral or dissatisfied
+53107	Female	39	Business	2065	1	2	2	1	0	0.0	neutral or dissatisfied
+75395	Male	17	Business	2342	3	5	5	5	0	0.0	satisfied
+19580	Male	37	Eco	173	3	3	3	3	93	99.0	neutral or dissatisfied
+77032	Male	34	Eco	368	2	2	5	1	0	0.0	neutral or dissatisfied
+42198	Female	49	Eco	748	1	4	4	5	49	49.0	satisfied
+6985	Female	54	Business	1903	3	5	5	4	0	0.0	satisfied
+89822	Female	20	Eco	1069	1	4	3	2	0	0.0	neutral or dissatisfied
+4380	Female	52	Business	3894	1	3	5	2	0	50.0	satisfied
+108923	Female	44	Eco	1183	4	2	5	5	5	0.0	satisfied
+76291	Female	21	Eco	2677	3	3	4	1	0	17.0	neutral or dissatisfied
+87842	Female	64	Eco	214	2	3	4	4	81	72.0	neutral or dissatisfied
+98703	Male	49	Eco	861	1	5	4	3	0	44.0	neutral or dissatisfied
+80641	Male	43	Eco	282	1	4	4	1	0	0.0	neutral or dissatisfied
+107586	Female	45	Business	423	4	4	4	4	1	0.0	neutral or dissatisfied
+92882	Female	57	Business	3259	2	5	4	4	0	0.0	satisfied
+45533	Male	63	Eco	566	2	5	1	5	0	0.0	satisfied
+125911	Male	62	Eco	1013	1	2	3	4	0	11.0	neutral or dissatisfied
+86568	Female	61	Eco Plus	762	5	2	2	4	0	23.0	neutral or dissatisfied
+118847	Female	18	Eco Plus	304	0	4	3	2	44	58.0	neutral or dissatisfied
+102099	Female	46	Business	2961	3	5	4	4	416	407.0	satisfied
+88925	Female	43	Business	2935	2	4	4	3	18	2.0	satisfied
+89716	Male	56	Eco	1005	2	3	3	3	24	35.0	neutral or dissatisfied
+54873	Female	39	Business	3207	1	4	4	4	3	0.0	satisfied
+4354	Female	50	Business	2845	1	3	3	4	0	0.0	neutral or dissatisfied
+1609	Male	42	Business	140	5	4	3	2	0	0.0	neutral or dissatisfied
+46669	Female	40	Eco	251	2	3	3	4	0	7.0	satisfied
+2420	Female	41	Eco	604	5	5	5	5	0	0.0	satisfied
+86676	Female	25	Business	952	4	4	5	4	0	0.0	satisfied
+122412	Male	23	Eco	1470	0	4	4	4	0	2.0	satisfied
+112547	Male	17	Business	846	4	5	5	2	0	0.0	satisfied
+81539	Male	10	Eco	1124	1	3	5	3	0	0.0	neutral or dissatisfied
+44355	Male	37	Eco	596	4	3	4	4	0	0.0	satisfied
+55564	Male	20	Eco	395	0	5	5	2	0	0.0	satisfied
+81036	Female	59	Business	1399	4	3	3	3	2	3.0	satisfied
+62565	Female	30	Business	1846	2	5	5	4	14	0.0	satisfied
+74322	Male	36	Business	1464	2	4	4	5	0	0.0	satisfied
+67090	Female	29	Business	1121	2	5	5	2	0	0.0	neutral or dissatisfied
+51430	Female	59	Eco Plus	86	2	1	1	4	0	0.0	neutral or dissatisfied
+99815	Female	68	Business	468	0	4	4	2	0	0.0	satisfied
+3643	Male	61	Business	1961	1	4	4	3	102	97.0	satisfied
+97188	Female	48	Eco	1129	4	2	3	4	0	0.0	neutral or dissatisfied
+38294	Male	25	Business	2342	1	2	1	4	46	48.0	satisfied
+96883	Male	8	Eco	781	3	5	5	5	1	0.0	neutral or dissatisfied
+31773	Male	65	Eco	602	2	4	4	5	0	0.0	neutral or dissatisfied
+53367	Male	26	Business	1452	5	4	4	2	0	15.0	neutral or dissatisfied
+5512	Male	53	Business	431	2	4	4	1	6	11.0	neutral or dissatisfied
+22172	Female	29	Eco	773	2	3	4	4	4	13.0	neutral or dissatisfied
+92685	Female	30	Eco	507	2	3	3	4	0	0.0	neutral or dissatisfied
+81531	Female	50	Business	2283	5	1	1	4	13	5.0	neutral or dissatisfied
+64202	Female	31	Business	2436	3	3	4	1	0	0.0	neutral or dissatisfied
+64306	Female	41	Business	2223	5	4	4	5	10	5.0	satisfied
+17380	Female	44	Eco	533	3	2	2	2	58	54.0	neutral or dissatisfied
+33631	Female	7	Eco	399	2	5	4	1	0	0.0	neutral or dissatisfied
+109499	Male	59	Business	951	3	4	4	5	0	0.0	satisfied
+94745	Female	53	Business	192	2	5	5	4	0	0.0	satisfied
+126484	Male	43	Business	1849	5	4	4	4	2	0.0	neutral or dissatisfied
+90246	Male	46	Business	721	5	2	2	3	39	29.0	neutral or dissatisfied
+109782	Male	24	Business	1092	2	4	3	2	0	0.0	neutral or dissatisfied
+112610	Male	39	Business	239	3	4	4	4	0	0.0	satisfied
+72338	Male	37	Business	985	1	5	4	5	2	15.0	neutral or dissatisfied
+93939	Female	40	Eco	107	3	4	4	3	58	43.0	neutral or dissatisfied
+126750	Male	25	Eco	2521	3	4	4	4	0	18.0	neutral or dissatisfied
+36975	Female	28	Eco	805	5	2	5	5	0	0.0	satisfied
+3017	Male	44	Business	922	4	1	1	4	0	0.0	neutral or dissatisfied
+93973	Female	21	Business	1218	3	3	2	4	57	35.0	neutral or dissatisfied
+69643	Male	55	Business	2945	2	2	2	2	0	8.0	neutral or dissatisfied
+123218	Male	17	Eco	328	3	4	4	5	0	0.0	neutral or dissatisfied
+122185	Male	49	Business	541	4	3	3	5	0	0.0	satisfied
+16656	Male	39	Eco	488	4	4	4	3	3	12.0	neutral or dissatisfied
+57284	Male	38	Eco	628	4	4	4	5	0	0.0	satisfied
+114246	Male	33	Business	948	1	5	5	4	0	0.0	satisfied
+84364	Female	35	Business	606	1	5	5	5	0	0.0	satisfied
+53261	Male	45	Business	901	3	5	4	4	0	0.0	neutral or dissatisfied
+69411	Female	70	Business	2437	3	2	2	4	0	0.0	neutral or dissatisfied
+38637	Male	30	Business	2611	2	4	4	4	11	0.0	satisfied
+125026	Female	42	Eco Plus	184	3	5	1	5	0	0.0	neutral or dissatisfied
+41620	Female	34	Eco Plus	1464	0	4	5	2	3	14.0	satisfied
+38761	Male	24	Eco	354	2	1	2	4	0	0.0	satisfied
+3189	Male	39	Business	185	3	2	3	2	105	101.0	neutral or dissatisfied
+26509	Male	48	Eco	829	3	4	4	3	5	11.0	neutral or dissatisfied
+38521	Male	44	Eco	2446	2	5	4	2	20	0.0	satisfied
+11753	Male	31	Eco	395	1	2	3	2	5	7.0	neutral or dissatisfied
+45683	Female	37	Business	2861	3	4	4	5	0	0.0	satisfied
+23806	Male	80	Business	3247	1	4	4	5	50	37.0	satisfied
+73308	Male	22	Eco	1005	4	4	5	4	0	0.0	satisfied
+17747	Male	52	Eco	383	0	5	5	1	0	0.0	satisfied
+46329	Male	59	Eco	420	5	3	3	1	5	29.0	neutral or dissatisfied
+27803	Male	69	Business	1448	3	3	3	2	0	0.0	neutral or dissatisfied
+41993	Female	44	Eco	106	4	5	5	1	0	0.0	satisfied
+20855	Female	14	Eco	357	4	4	4	1	0	0.0	neutral or dissatisfied
+42032	Female	54	Business	3968	3	5	5	5	0	0.0	satisfied
+42506	Female	68	Eco	541	4	5	5	2	4	0.0	neutral or dissatisfied
+36484	Male	35	Business	1121	4	3	3	5	10	16.0	neutral or dissatisfied
+33321	Male	31	Eco	2409	1	5	2	5	0	0.0	satisfied
+49440	Female	54	Eco	308	5	5	5	5	0	0.0	satisfied
+117775	Female	47	Business	1891	3	4	4	5	0	0.0	satisfied
+98812	Male	30	Business	763	4	4	5	2	15	8.0	satisfied
+113150	Male	40	Business	2802	2	4	4	4	31	23.0	satisfied
+101662	Male	46	Business	2106	5	3	3	2	24	0.0	neutral or dissatisfied
+76362	Female	40	Business	931	2	5	5	4	93	101.0	neutral or dissatisfied
+103160	Male	40	Business	3799	5	5	5	3	81	96.0	satisfied
+6054	Female	29	Eco	672	3	5	5	5	0	0.0	neutral or dissatisfied
+52694	Female	53	Eco Plus	110	5	3	3	4	0	0.0	neutral or dissatisfied
+81256	Female	17	Business	1020	0	5	4	4	11	0.0	satisfied
+115026	Male	27	Business	358	3	4	4	5	0	0.0	satisfied
+31424	Female	77	Business	203	3	4	2	4	0	11.0	neutral or dissatisfied
+36154	Male	36	Eco Plus	818	3	3	3	2	21	37.0	neutral or dissatisfied
+73038	Male	43	Eco	1096	3	2	3	3	68	43.0	neutral or dissatisfied
+70922	Female	68	Business	2832	3	3	3	3	113	105.0	satisfied
+6442	Male	28	Eco	296	3	5	5	5	17	13.0	neutral or dissatisfied
+23792	Male	25	Eco	374	2	1	1	4	25	29.0	neutral or dissatisfied
+62854	Female	39	Business	2446	2	4	4	3	0	0.0	satisfied
+125922	Female	55	Eco	993	1	3	3	4	0	0.0	neutral or dissatisfied
+101735	Male	58	Business	1590	3	4	4	4	2	0.0	satisfied
+13793	Female	18	Eco Plus	878	0	3	2	4	20	20.0	satisfied
+45544	Female	64	Business	166	5	4	5	2	0	0.0	satisfied
+128499	Male	7	Eco	304	4	3	2	5	0	0.0	neutral or dissatisfied
+75319	Male	41	Business	2556	3	4	3	5	0	11.0	satisfied
+63062	Female	56	Eco	948	3	3	3	3	0	0.0	neutral or dissatisfied
+69088	Male	9	Eco	1389	1	4	5	1	0	0.0	neutral or dissatisfied
+56055	Male	25	Eco	2475	3	5	4	3	0	0.0	neutral or dissatisfied
+23256	Male	24	Eco	783	1	3	2	4	0	0.0	neutral or dissatisfied
+2766	Female	55	Business	764	2	5	5	3	0	0.0	satisfied
+88472	Female	17	Eco	406	3	3	4	4	40	29.0	neutral or dissatisfied
+92733	Female	55	Business	1298	2	5	5	4	0	0.0	satisfied
+8997	Male	37	Business	2214	1	4	4	1	28	19.0	neutral or dissatisfied
+72815	Male	25	Eco Plus	645	5	4	3	3	86	82.0	neutral or dissatisfied
+37792	Male	46	Eco Plus	944	5	5	5	5	0	0.0	satisfied
+115023	Male	39	Business	308	4	4	4	4	4	8.0	satisfied
+127160	Female	27	Eco	651	2	4	3	1	124	114.0	neutral or dissatisfied
+115148	Female	21	Eco	337	2	3	2	2	137	138.0	neutral or dissatisfied
+43633	Female	39	Eco	119	0	3	1	3	187	191.0	neutral or dissatisfied
+26473	Male	64	Eco	919	3	1	3	2	0	0.0	neutral or dissatisfied
+42952	Female	27	Eco	259	3	5	3	2	0	0.0	neutral or dissatisfied
+40592	Male	37	Eco	117	3	3	3	5	0	0.0	neutral or dissatisfied
+120510	Female	63	Eco Plus	449	5	2	2	1	0	0.0	satisfied
+125418	Male	32	Business	735	2	5	4	4	0	0.0	neutral or dissatisfied
+18427	Female	59	Business	201	3	5	3	3	1	0.0	satisfied
+45697	Female	40	Eco Plus	896	1	4	3	2	8	10.0	neutral or dissatisfied
+55250	Male	57	Eco	1009	3	5	4	4	26	27.0	neutral or dissatisfied
+49711	Male	25	Eco	156	2	1	5	1	0	0.0	neutral or dissatisfied
+41865	Male	25	Eco	483	3	4	5	5	5	0.0	neutral or dissatisfied
+67501	Male	60	Eco Plus	641	3	5	5	5	7	0.0	neutral or dissatisfied
+92116	Male	61	Eco	1532	3	4	3	2	0	0.0	neutral or dissatisfied
+43629	Male	15	Eco	190	2	4	5	1	7	0.0	neutral or dissatisfied
+19680	Female	51	Eco	409	5	4	4	3	12	6.0	satisfied
+48176	Female	23	Business	236	4	3	4	3	0	0.0	neutral or dissatisfied
+107843	Male	45	Business	2539	4	5	5	3	10	3.0	satisfied
+1878	Male	13	Eco	931	5	5	4	4	0	4.0	satisfied
+76953	Female	31	Business	1990	2	3	4	5	18	6.0	neutral or dissatisfied
+66370	Male	40	Business	3298	3	3	3	5	0	0.0	satisfied
+790	Female	47	Business	482	2	4	4	4	9	0.0	satisfied
+41623	Male	15	Eco Plus	1504	3	1	1	2	0	0.0	neutral or dissatisfied
+40956	Female	41	Eco	601	1	3	2	4	1	0.0	neutral or dissatisfied
+79213	Male	22	Eco	1990	2	3	4	1	0	0.0	neutral or dissatisfied
+30364	Male	30	Business	1945	1	5	1	5	36	33.0	satisfied
+64612	Male	60	Business	1688	3	4	4	5	32	28.0	satisfied
+17057	Male	39	Business	3905	5	5	5	1	0	0.0	satisfied
+96444	Male	44	Business	302	2	5	5	4	31	22.0	satisfied
+71624	Female	49	Eco	797	5	2	2	3	29	19.0	neutral or dissatisfied
+54240	Male	35	Business	2615	5	4	4	3	0	0.0	satisfied
+31294	Male	40	Eco Plus	770	1	4	5	4	22	17.0	neutral or dissatisfied
+118896	Male	47	Eco	587	1	3	4	1	35	18.0	neutral or dissatisfied
+53750	Female	12	Eco Plus	1208	1	3	3	2	1	0.0	neutral or dissatisfied
+32975	Female	50	Eco	163	3	5	4	3	0	0.0	neutral or dissatisfied
+13179	Male	24	Business	542	1	4	2	5	7	9.0	satisfied
+120172	Male	52	Eco	335	5	4	4	5	0	0.0	satisfied
+76099	Female	14	Eco	669	1	5	5	5	53	41.0	neutral or dissatisfied
+50399	Male	16	Business	2579	4	3	4	2	0	0.0	neutral or dissatisfied
+56284	Male	40	Business	2227	5	4	4	3	15	50.0	satisfied
+80295	Male	54	Eco	746	4	3	3	2	0	0.0	neutral or dissatisfied
+111883	Male	72	Business	3712	4	4	4	4	0	0.0	neutral or dissatisfied
+22828	Female	22	Business	134	5	3	3	3	79	70.0	neutral or dissatisfied
+81352	Male	24	Eco	1299	2	2	3	5	1	0.0	neutral or dissatisfied
+3488	Female	45	Business	1862	5	2	2	3	31	30.0	neutral or dissatisfied
+15894	Male	33	Eco	269	3	2	3	4	0	0.0	satisfied
+51938	Female	39	Business	936	1	3	3	1	17	3.0	satisfied
+44254	Male	21	Eco	118	1	4	3	3	0	5.0	neutral or dissatisfied
+26778	Male	41	Eco	1199	2	3	4	3	4	0.0	neutral or dissatisfied
+49352	Female	39	Eco	158	2	4	1	2	0	0.0	neutral or dissatisfied
+94980	Female	24	Eco	148	1	1	2	2	3	8.0	neutral or dissatisfied
+23486	Male	51	Eco	576	1	4	4	4	17	24.0	neutral or dissatisfied
+30993	Female	44	Eco	391	2	1	1	4	0	2.0	neutral or dissatisfied
+57676	Male	42	Business	2711	3	4	4	4	5	18.0	satisfied
+104952	Female	49	Business	314	3	5	5	5	0	0.0	neutral or dissatisfied
+65054	Male	61	Eco	282	4	4	5	5	0	0.0	satisfied
+61313	Female	59	Business	1605	4	5	5	3	3	0.0	satisfied
+97778	Female	43	Business	1825	1	4	4	1	6	0.0	neutral or dissatisfied
+10236	Female	48	Business	3195	1	2	2	3	0	0.0	neutral or dissatisfied
+119678	Female	27	Business	1303	2	4	4	5	0	0.0	neutral or dissatisfied
+5341	Female	40	Business	785	1	4	3	5	247	286.0	satisfied
+43504	Male	63	Eco	624	3	3	5	2	7	17.0	neutral or dissatisfied
+68573	Male	16	Eco	1616	2	3	4	5	0	0.0	neutral or dissatisfied
+60207	Male	25	Eco	1546	2	5	4	2	0	0.0	neutral or dissatisfied
+67099	Male	40	Eco	1102	3	3	4	1	0	0.0	neutral or dissatisfied
+33312	Male	25	Eco	1407	4	4	4	5	14	22.0	satisfied
+22560	Female	47	Business	300	3	1	1	3	0	0.0	neutral or dissatisfied
+29634	Female	36	Business	1048	1	4	4	1	0	0.0	neutral or dissatisfied
+119122	Male	67	Eco	1020	1	2	3	5	0	0.0	neutral or dissatisfied
+115503	Male	33	Eco	308	2	3	3	1	13	12.0	neutral or dissatisfied
+82380	Female	38	Business	2848	3	4	4	3	20	1.0	satisfied
+48131	Male	46	Business	2903	0	5	4	3	13	0.0	satisfied
+124582	Female	47	Business	500	5	5	5	4	0	0.0	satisfied
+72750	Male	26	Business	806	4	5	4	2	0	0.0	satisfied
+123767	Male	33	Business	2703	2	5	5	4	0	0.0	satisfied
+126632	Female	44	Business	602	4	2	2	3	0	0.0	satisfied
+13247	Female	35	Eco	468	1	5	5	2	0	0.0	satisfied
+62234	Male	54	Eco	2454	2	4	4	5	0	0.0	neutral or dissatisfied
+64146	Male	43	Business	989	1	4	4	5	0	0.0	satisfied
+109855	Female	37	Eco	1079	4	3	4	1	24	16.0	neutral or dissatisfied
+103861	Female	16	Eco	979	3	4	3	3	0	25.0	neutral or dissatisfied
+60754	Female	58	Business	1908	2	5	5	4	0	0.0	satisfied
+98299	Female	11	Eco	1072	4	3	4	1	0	0.0	neutral or dissatisfied
+38584	Male	22	Eco Plus	2475	5	3	4	2	48	77.0	neutral or dissatisfied
+84490	Male	35	Eco	2994	4	3	2	2	0	0.0	neutral or dissatisfied
+14875	Female	71	Business	2119	2	4	4	4	0	0.0	satisfied
+48090	Male	44	Business	3785	4	3	5	2	0	16.0	satisfied
+64324	Male	50	Business	3336	5	5	5	3	0	0.0	satisfied
+68561	Female	22	Business	1616	4	3	4	2	0	0.0	satisfied
+69472	Female	69	Eco	1096	1	5	5	3	0	0.0	neutral or dissatisfied
+117618	Male	48	Business	620	4	3	3	3	13	0.0	neutral or dissatisfied
+14928	Male	29	Eco Plus	343	4	4	4	2	0	0.0	satisfied
+8949	Male	67	Eco	328	3	4	4	5	0	0.0	neutral or dissatisfied
+119765	Male	7	Eco Plus	1325	3	4	5	2	0	6.0	neutral or dissatisfied
+54211	Male	29	Eco Plus	1400	2	2	2	5	0	0.0	satisfied
+16797	Male	25	Eco	1017	4	2	2	5	126		neutral or dissatisfied
+39714	Female	24	Business	2229	0	4	3	5	0	1.0	satisfied
+61650	Female	56	Business	1635	2	4	3	4	145	122.0	satisfied
+66594	Male	34	Business	761	1	4	4	4	10	1.0	satisfied
+78968	Male	45	Business	356	1	4	4	4	60	41.0	satisfied
+118926	Female	42	Business	1874	4	2	2	5	20	30.0	satisfied
+112399	Female	47	Business	3240	1	4	4	3	12	2.0	satisfied
+81713	Male	23	Eco Plus	907	1	4	3	1	3	0.0	neutral or dissatisfied
+42402	Male	18	Eco Plus	817	2	1	5	5	0	5.0	neutral or dissatisfied
+14788	Female	27	Eco	622	4	3	4	5	75	61.0	neutral or dissatisfied
+16996	Male	23	Business	843	2	4	4	3	0	0.0	neutral or dissatisfied
+59008	Female	24	Business	1723	1	5	5	5	80	103.0	satisfied
+13602	Male	48	Eco Plus	227	3	1	4	4	0	0.0	satisfied
+98144	Female	33	Eco	745	3	4	4	3	0	0.0	neutral or dissatisfied
+27994	Female	19	Eco	1616	4	4	4	1	2	0.0	neutral or dissatisfied
+116125	Male	48	Eco	342	1	5	5	2	4	0.0	neutral or dissatisfied
+110235	Male	26	Business	2401	2	4	4	4	0	0.0	satisfied
+104696	Male	53	Business	159	4	4	5	5	15	13.0	satisfied
+18662	Male	19	Eco	262	3	2	4	1	3	0.0	neutral or dissatisfied
+50454	Female	18	Eco	326	0	5	2	3	0	0.0	neutral or dissatisfied
+35298	Female	61	Eco	944	2	3	3	3	87	79.0	neutral or dissatisfied
+17541	Female	19	Business	970	0	4	4	1	12	0.0	neutral or dissatisfied
+99655	Female	9	Business	920	3	3	4	3	7	3.0	neutral or dissatisfied
+63601	Male	29	Business	1440	5	5	5	4	8	9.0	satisfied
+69836	Male	38	Business	1592	4	2	2	4	0	0.0	neutral or dissatisfied
+57583	Female	27	Eco	997	3	4	4	3	0	0.0	neutral or dissatisfied
+4987	Male	48	Business	502	3	4	4	4	0	0.0	satisfied
+94548	Female	55	Eco	528	1	2	2	1	5	0.0	neutral or dissatisfied
+48059	Female	26	Eco	677	5	4	4	3	0	5.0	satisfied
+14437	Female	33	Eco	674	1	1	2	5	0	0.0	neutral or dissatisfied
+79398	Female	62	Business	3424	3	3	3	4	0	0.0	neutral or dissatisfied
+48238	Male	38	Eco	391	3	5	5	2	68	77.0	neutral or dissatisfied
+49494	Female	36	Business	209	4	4	5	2	0	0.0	satisfied
+21101	Male	39	Eco	227	5	3	3	3	42	34.0	neutral or dissatisfied
+93160	Male	27	Eco	1183	1	3	5	5	20	0.0	neutral or dissatisfied
+40831	Male	33	Business	3151	3	4	1	5	2	15.0	satisfied
+16414	Male	47	Business	2356	2	2	2	2	0	0.0	neutral or dissatisfied
+67575	Male	39	Business	1235	2	2	2	5	8	0.0	satisfied
+5675	Female	27	Business	147	2	5	5	2	0	0.0	neutral or dissatisfied
+83603	Male	56	Business	409	2	4	4	3	18	6.0	satisfied
+126503	Male	67	Eco	1788	2	4	4	2	0	7.0	neutral or dissatisfied
+97633	Male	34	Eco	748	2	4	3	3	129	122.0	neutral or dissatisfied
+105253	Male	43	Business	2106	1	4	4	4	5	0.0	satisfied
+128930	Male	51	Business	2241	3	4	4	5	0	0.0	satisfied
+63692	Female	39	Business	853	3	5	5	3	0	0.0	satisfied
+10592	Male	58	Business	2957	5	5	4	5	45	44.0	satisfied
+65236	Female	38	Business	190	4	4	4	1	0	0.0	satisfied
+75594	Female	21	Eco	337	0	2	2	5	0	0.0	satisfied
+37492	Male	37	Business	2376	5	1	1	3	0	0.0	neutral or dissatisfied
+89014	Female	53	Business	1919	1	3	3	2	100	80.0	neutral or dissatisfied
+50921	Male	11	Eco	337	2	5	3	5	0	0.0	neutral or dissatisfied
+108325	Female	46	Business	1844	5	5	5	5	39	43.0	satisfied
+67894	Female	46	Eco	1205	4	1	1	2	0	0.0	neutral or dissatisfied
+70093	Male	26	Business	550	4	4	4	2	0	0.0	neutral or dissatisfied
+65907	Male	28	Business	3935	2	5	5	5	0	0.0	satisfied
+44188	Female	37	Business	2979	4	5	5	4	0	0.0	satisfied
+81300	Male	51	Eco Plus	1020	2	3	5	5	52	30.0	neutral or dissatisfied
+98286	Male	36	Eco	1136	5	3	4	1	0	28.0	satisfied
+126924	Female	59	Business	651	4	2	2	3	0	0.0	neutral or dissatisfied
+649	Male	37	Business	164	2	4	4	4	0	31.0	neutral or dissatisfied
+70975	Male	43	Business	802	4	5	5	4	0	0.0	satisfied
+25240	Female	14	Eco	919	2	3	5	5	0	0.0	neutral or dissatisfied
+122472	Female	49	Business	3365	4	4	4	4	0	0.0	satisfied
+118617	Male	25	Business	651	5	1	2	2	96	80.0	neutral or dissatisfied
+95726	Female	22	Eco	453	5	2	3	2	0	23.0	neutral or dissatisfied
+2072	Male	72	Business	2450	3	3	3	4	12	0.0	neutral or dissatisfied
+74312	Male	55	Business	3121	3	4	4	3	0	3.0	satisfied
+100888	Female	34	Business	377	3	4	4	4	0	0.0	neutral or dissatisfied
+117017	Female	36	Business	2993	2	2	2	4	9	24.0	neutral or dissatisfied
+27978	Male	31	Eco	2378	5	3	4	2	0	12.0	neutral or dissatisfied
+70390	Male	38	Business	1562	4	4	4	3	13	8.0	satisfied
+43795	Female	20	Eco	282	3	3	3	2	0	0.0	neutral or dissatisfied
+41892	Female	47	Business	129	2	4	4	1	12	8.0	satisfied
+110075	Male	76	Business	579	2	5	5	1	0	0.0	neutral or dissatisfied
+20727	Male	28	Eco	707	1	5	5	5	0	0.0	neutral or dissatisfied
+49704	Male	35	Business	3732	4	5	5	5	0	1.0	satisfied
+81384	Female	49	Eco	874	3	2	2	1	0	0.0	neutral or dissatisfied
+70802	Female	15	Eco Plus	328	4	3	5	4	0	0.0	neutral or dissatisfied
+117350	Male	32	Business	296	4	4	4	5	0	0.0	satisfied
+94917	Male	55	Business	2132	2	3	3	2	0	0.0	neutral or dissatisfied
+72231	Male	24	Business	919	4	4	4	1	10	0.0	satisfied
+28781	Male	8	Business	2053	4	5	5	5	0	0.0	satisfied
+122659	Female	39	Business	361	1	4	4	1	0	6.0	neutral or dissatisfied
+19566	Female	22	Eco	173	4	4	3	2	13	14.0	neutral or dissatisfied
+14415	Female	42	Business	2632	4	4	4	2	23	22.0	satisfied
+37387	Male	45	Business	2931	2	5	5	2	0	0.0	satisfied
+2501	Female	24	Eco	280	4	5	4	4	0	3.0	neutral or dissatisfied
+61751	Female	15	Eco	1608	4	4	4	2	0	0.0	satisfied
+60840	Female	53	Business	1754	1	5	5	3	0	0.0	satisfied
+103475	Female	56	Business	2719	5	3	3	3	0	0.0	satisfied
+93139	Female	29	Business	1791	3	5	4	5	9	0.0	satisfied
+74739	Male	8	Eco	1464	2	3	4	2	0	0.0	neutral or dissatisfied
+37097	Female	41	Business	2417	2	4	4	4	0	28.0	satisfied
+122896	Female	48	Business	2416	1	5	5	3	0	0.0	satisfied
+118916	Female	62	Eco	570	2	4	4	3	0	0.0	neutral or dissatisfied
+11694	Male	44	Business	2855	4	4	4	3	0	12.0	satisfied
+127390	Male	57	Business	868	1	4	4	3	0	0.0	satisfied
+1613	Male	62	Business	968	2	3	3	5	0	1.0	neutral or dissatisfied
+96510	Male	61	Eco	436	3	5	5	5	28	29.0	neutral or dissatisfied
+72817	Female	12	Eco Plus	1045	1	4	5	1	0	0.0	neutral or dissatisfied
+87228	Male	50	Business	3880	1	4	4	4	36	27.0	satisfied
+66857	Male	11	Eco	731	1	3	3	5	0	1.0	neutral or dissatisfied
+16687	Male	65	Eco Plus	605	1	4	4	5	14	6.0	neutral or dissatisfied
+69974	Male	39	Business	3637	3	4	4	5	0	0.0	satisfied
+123377	Male	69	Eco	644	2	5	5	5	25	17.0	neutral or dissatisfied
+9749	Male	55	Eco	908	4	4	2	5	3	0.0	satisfied
+36878	Male	22	Business	1182	0	3	1	1	0	0.0	satisfied
+56188	Female	12	Eco	1569	2	2	3	4	0	0.0	neutral or dissatisfied
+117387	Female	26	Eco	912	3	3	4	3	0	0.0	neutral or dissatisfied
+57805	Female	44	Eco	1235	3	4	4	1	0	0.0	neutral or dissatisfied
+109462	Male	38	Business	3048	2	5	5	5	8	1.0	satisfied
+52980	Male	67	Business	1208	3	4	4	5	0	0.0	satisfied
+48052	Male	17	Eco	677	2	5	4	5	0	0.0	neutral or dissatisfied
+48042	Male	40	Eco	896	2	3	4	1	36	25.0	neutral or dissatisfied
+81618	Female	63	Eco Plus	334	2	4	1	2	17	0.0	neutral or dissatisfied
+80276	Female	22	Eco	746	1	5	5	5	27	44.0	neutral or dissatisfied
+101631	Female	26	Eco	1371	1	4	4	5	0	0.0	neutral or dissatisfied
+4280	Male	35	Eco	502	3	3	1	4	0	0.0	satisfied
+35632	Female	30	Eco Plus	1047	2	4	1	4	0	0.0	satisfied
+54547	Male	60	Eco	925	3	2	3	2	8	0.0	neutral or dissatisfied
+81291	Female	66	Eco	1020	1	2	2	3	7	0.0	neutral or dissatisfied
+40654	Male	22	Eco	599	0	5	4	5	6	0.0	satisfied
+113570	Female	32	Business	3699	5	5	5	3	1	0.0	satisfied
+116585	Male	44	Business	2745	2	4	4	3	98	84.0	satisfied
+22904	Male	60	Eco Plus	151	4	5	4	3	19	4.0	neutral or dissatisfied
+44712	Male	26	Eco	268	5	5	5	5	13	0.0	satisfied
+70897	Male	40	Business	1721	4	4	4	5	12	9.0	satisfied
+98484	Female	34	Business	402	4	5	5	2	2	0.0	neutral or dissatisfied
+13787	Male	52	Eco	878	2	1	3	5	0	0.0	neutral or dissatisfied
+2395	Male	21	Eco	641	3	5	5	1	0	0.0	neutral or dissatisfied
+72992	Male	36	Eco	696	3	1	2	1	25	24.0	neutral or dissatisfied
+46484	Male	54	Eco	73	4	5	1	4	0	0.0	satisfied
+100300	Female	23	Eco	1011	2	2	3	3	15	35.0	neutral or dissatisfied
+128704	Female	25	Business	1464	3	4	5	4	0	0.0	satisfied
+5183	Male	50	Business	2977	1	4	4	4	0	5.0	satisfied
+48103	Female	42	Eco	236	2	3	5	4	1	5.0	neutral or dissatisfied
+42586	Male	34	Eco Plus	315	4	3	4	4	0	0.0	satisfied
+126730	Female	26	Eco	1165	2	3	4	2	63	50.0	neutral or dissatisfied
+108384	Male	9	Eco	1844	1	3	4	1	0	0.0	neutral or dissatisfied
+6411	Male	62	Eco	240	3	4	3	5	10	3.0	neutral or dissatisfied
+85645	Female	55	Business	2804	5	4	5	4	0	0.0	satisfied
+79909	Male	26	Eco	1035	3	2	3	1	29	13.0	neutral or dissatisfied
+34868	Male	63	Eco	2248	2	4	5	5	14	11.0	satisfied
+45586	Female	39	Eco	260	3	1	4	4	13	0.0	satisfied
+31080	Male	56	Eco Plus	775	2	4	4	2	4	6.0	neutral or dissatisfied
+49890	Female	43	Business	89	0	3	3	1	0	0.0	satisfied
