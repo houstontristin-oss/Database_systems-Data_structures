@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Add Member</h1>
+<form method="POST">
+  <div class="mb-3">
+    <label class="form-label">Name</label>
+    <input type="text" name="name" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Email</label>
+    <input type="email" name="email" class="form-control" required>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Phone</label>
+    <input type="text" name="phone" class="form-control">
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Membership Type</label>
+    <select name="membership_type" class="form-select">
+      <option value="monthly">Monthly</option>
+      <option value="annual">Annual</option>
+      <option value="student">Student</option>
+      <option value="trial">Trial</option>
+    </select>
+  </div>
+  <button type="submit" class="btn btn-success">Add Member</button>
+  <a href="{{ url_for('members') }}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}

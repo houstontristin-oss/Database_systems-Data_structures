@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row">
+    <div class="col-md-6 mb-3">
+        <div class="card text-center">
+            <div class="card-body">
+                <h5 class="card-title">Total Members</h5>
+                <p class="card-text display-4">{{ members }}</p>
+                <a href="{{ url_for('members') }}" class="btn btn-primary">View Members</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 mb-3">
+        <div class="card text-center">
+            <div class="card-body">
+                <h5 class="card-title">Total Classes</h5>
+                <p class="card-text display-4">{{ classes }}</p>
+                <a href="{{ url_for('classes') }}" class="btn btn-primary">View Classes</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

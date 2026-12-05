@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Check-in for Session {{ session_id }}</h1>
+<form method="POST">
+  <div class="mb-3">
+    <label class="form-label">Select Member</label>
+    <select name="member_id" class="form-select">
+      <option value="">--Select--</option>
+      {% for m in members %}
+      <option value="{{ m.member_id }}">{{ m.name }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="mb-3">
+    <label class="form-label">Or Enter Non-Member Name</label>
+    <input type="text" name="non_member_name" class="form-control">
+  </div>
+  <button type="submit" class="btn btn-success">Check-in</button>
+  <a href="{{ url_for('sessions') }}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}

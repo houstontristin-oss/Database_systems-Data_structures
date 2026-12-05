@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Attendance History</h1>
+<table class="table table-striped table-hover">
+  <thead>
+    <tr>
+      <th>Class</th>
+      <th>Date</th>
+      <th>Start</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for r in rows %}
+    <tr>
+      <td>{{ r.class_name }}</td>
+      <td>{{ r.date }}</td>
+      <td>{{ r.start_time }}</td>
+      <td>{{ r.status }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+<a href="{{ url_for('members') }}" class="btn btn-secondary">Back to Members</a>
+{% endblock %}
